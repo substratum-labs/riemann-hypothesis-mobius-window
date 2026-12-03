@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [[ $# != 1 ]]; then
+  printf 'Usage: %s OUTPUT_DIRECTORY\n' "$0" >&2
+  exit 2
+fi
+
+output=$1
+if [[ -e "$output" || -L "$output" ]]; then
+  printf 'Choose a new output directory: %s\n' "$output" >&2
+  exit 2
+fi
+
+mkdir -p "$output/report" "$output/releases/v0.2"
+cp .nojekyll index.html "$output/"
+cp report/technical-report.html report/technical-report.pdf report/report.css "$output/report/"
+cp releases/v0.2/index.html releases/v0.2/history.jsonl "$output/releases/v0.2/"
