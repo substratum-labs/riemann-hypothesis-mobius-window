@@ -4,7 +4,7 @@ Can cancellation in the Möbius function lead to a proof of the Riemann Hypothes
 
 The baseline derives bounds for the original window and square cutoff from pinned arithmetic results of Alpöge and Claude. Our current goal is an independent one-sided bound at exponent $3/4$, using the actual Möbius coefficients and retaining the window, signs, and cutoff $R=\lfloor Y^{1/4}\rfloor$ for every sufficiently large real $Y$. This milestone remains open.
 
-**[Read the technical report](report/technical-report.pdf)** · [Follow the roadmap](#roadmap) · [Preview the proof constellation](#proof-constellation)
+**[Read the technical report](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.html)** · [Follow the roadmap](#roadmap) · [Preview the proof constellation](#proof-constellation)
 
 ## Roadmap
 
@@ -18,9 +18,9 @@ The baseline derives bounds for the original window and square cutoff from pinne
 
 | Material | What it covers |
 | :--- | :--- |
-| [Research homepage](index.html) | An overview of the Möbius-window approach and its three research stages. |
-| [Technical report (PDF)](report/technical-report.pdf) · [HTML edition](report/technical-report.html) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
-| [Proof constellation v0.2](releases/v0.2/index.html) · [Versioned event record](releases/v0.2/history.jsonl) | A fixed snapshot of the proof dependencies, partial estimates, and obstacles recorded along the way. |
+| [Research homepage](https://substratumlabs.ai/riemann-hypothesis-mobius-window/) | An overview of the Möbius-window approach and its three research stages. |
+| [Technical report](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.html) · [PDF](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.pdf) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
+| [Proof constellation v0.2](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.2/) · [Versioned event record](releases/v0.2/history.jsonl) | A fixed snapshot of the proof dependencies, partial estimates, and obstacles recorded along the way. |
 
 ## Proof constellation
 
