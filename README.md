@@ -1,15 +1,27 @@
 # Riemann Hypothesis · Möbius Window Research
 
-This first edition explores whether cancellation in the Möbius function, measured through the original smoothed window, can lead to a proof of the Riemann Hypothesis. The independent one-sided bound at exponent \(3/4\) remains open. The technical report records the baseline and its pinned arithmetic inputs.
+Can cancellation in the Möbius function lead to a proof of the Riemann Hypothesis? We study this question through the Möbius function's signed average against its original smooth window.
 
-| Included in the first edition | File |
-| --- | --- |
-| English homepage and research roadmap | [index.html](index.html) |
-| Technical report | [HTML](report/technical-report.html) · [PDF](report/technical-report.pdf) |
-| Proof constellation v0.2 | [Interactive page](releases/v0.2/index.html) · [versioned event record](releases/v0.2/history.jsonl) |
+The baseline derives bounds for the original window and square cutoff from pinned arithmetic results of Alpöge and Claude. Our current goal is an independent one-sided bound at exponent $3/4$, using the actual Möbius coefficients and retaining the window, signs, and cutoff $R=\lfloor Y^{1/4}\rfloor$ for every sufficiently large real $Y$. This milestone remains open.
 
-Download the repository and open index.html in a browser to use the interactive preview. The report PDF can be opened directly from GitHub.
+**[Read the technical report](report/technical-report.pdf)** · [Follow the roadmap](#roadmap) · [Preview the proof constellation](#proof-constellation)
 
-## Pages
+## Roadmap
 
-The GitHub Pages workflow is configured for manual deployment from the public main branch. It stages only the homepage, technical report, and fixed constellation listed above. For a later edition, review the files to publish and keep previous constellation records available at their versioned paths.
+| Stage | Status | What it establishes |
+| :--- | :--- | :--- |
+| **Reproduce the baseline** | Documented | Follow the pinned arithmetic inputs through zeta nonvanishing to the original window bounds and square cutoff. The report explains the scope of Lean verification. |
+| **Prove the independent $3/4$ bound** | In progress | Replace the shared arithmetic inputs with estimates for the actual Möbius coefficients. Combine the signed terms at the same scale with the original cutoff. |
+| **Work toward the critical line** | Planned | Seek a bound at exponent $1/2+\varepsilon$ for every $\varepsilon>0$. Control the square tail when passing from the truncated sum to the full Möbius window, then use the Mellin transform and the functional equation to connect the estimate to the zeta zeros. |
+
+## Materials in this edition
+
+| Material | What it covers |
+| :--- | :--- |
+| [Research homepage](index.html) | An overview of the Möbius-window approach and its three research stages. |
+| [Technical report (PDF)](report/technical-report.pdf) · [HTML edition](report/technical-report.html) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
+| [Proof constellation v0.2](releases/v0.2/index.html) · [Versioned event record](releases/v0.2/history.jsonl) | A fixed snapshot of the proof dependencies, partial estimates, and obstacles recorded along the way. |
+
+## Proof constellation
+
+[Download the repository](https://github.com/substratum-labs/riemann-hypothesis-mobius-window/archive/refs/heads/main.zip), extract it, and open [index.html](index.html) in your browser. Select a star to see the result, its evidence, and the remaining obligation. Use **Replay** to follow the recorded steps in order.
