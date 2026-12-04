@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The central Mellin band and the one-slot test</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.17</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#rectangle">The finite rectangle</a></li><li><a href="#filter">The central Gaussian split</a></li><li><a href="#test">The one-slot mean-square test</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>The central Mellin band and the one-slot test</h1>
+<p>The wide-ratio estimate can discard a fixed central Mellin band after a Gaussian split. A separate test shows that the proposed uniform one-slot mean square in a fixed unit band would already imply a power saving for Mertens sums.</p>
+<h2 id="rectangle">1. The finite rectangle</h2>
+<p>Write <var>z</var> = σ + <var>it</var>. Integrating the fractional-part formula for ζ by parts gives ζ(<var>z</var>) = (<var>z</var> + 1)(1/(2(<var>z</var> − 1)) − <var>z</var>∫<sub>1</sub><sup>∞</sup><var>B</var>(<var>x</var>)<var>x</var><sup>−<var>z</var>−2</sup> d<var>x</var>), where <var>B</var>(<var>x</var>) = ({<var>x</var>}² − {<var>x</var>})/2 and |<var>B</var>| ≤ 1/8. On 1/3 ≤ σ ≤ 11/10 and |<var>t</var>| ≤ 2, the inequality |<var>z</var>||<var>z</var> − 1| &lt; 4(1 + σ) makes the second term strictly smaller than the first. The pole at 1 gives a zero of the reciprocal. This supplies the finite rectangle needed for the column with ζ(2<var>s</var>) in the denominator.</p>
+<h2 id="filter">2. The central Gaussian split</h2>
+<p>On the original Mellin line <var>c</var> = 1/2 + 1/<var>L</var>, where <var>L</var> = log(2<var>Y</var>), use the unit-mass Gaussian of parameter 9<var>L</var>/50 integrated over centers <var>v</var> in [−1/2, 1/2]. Its holomorphic extension <var>E</var><sub><var>Y</var></sub>(<var>s</var>) uses exp((9<var>L</var>/50)(<var>s</var> − <var>c</var> − <var>iv</var>)²). Split the kernel by <var>E</var><sub><var>Y</var></sub> and 1 − <var>E</var><sub><var>Y</var></sub>.</p>
+<p>For the first part, move the segment |Im <var>s</var>| ≤ 1 to Re <var>s</var> = 1/6. Its Gaussian growth on the new line is O(<var>Y</var><sup>1/50</sup>). The actual row weight (<var>T</var>/<var>b</var>)<sup>1/6</sup> contributes at most <var>Y</var><sup>1/40</sup>/<var>b</var><sup>1/6</sup>. The outer rows cost <var>Y</var><sup>7/10</sup> with a convergent multiplier sum, yielding O(<var>Y</var><sup>149/200</sup>). The horizontal connectors and the original line outside height 1 have smaller costs. In the remainder, |1 − <var>E</var><sub><var>Y</var></sub>| is O(exp(−18<var>L</var>/625)) at |Im <var>s</var>| ≤ 1/10, so that interval also fits the original error budget. The retained integral uses 1 − <var>E</var><sub><var>Y</var></sub> and Mellin heights 1/10 &lt; |Im <var>s</var>| ≤ <var>L</var>. The genuine two outer Möbius polynomials stay in the integral.</p>
+<h2 id="test">3. The one-slot mean-square test</h2>
+<p>In the unmarked lower slot, write <var>U</var> = <var>Y</var><sup>347/1000</sup>. If the weighted Möbius polynomial on [<var>U</var>/4, 4<var>U</var>] had a relative <var>Y</var><sup>−1/40</sup> saving in its unit-frequency mean square at every sufficiently large real <var>Y</var>, it would yield |Σ<sub><var>n</var>≤<var>X</var></sub> μ(<var>n</var>)| = O<sub>ε</sub>(<var>X</var><sup>669/694+ε</sup>). To see this, divide the base of each phase by <var>U</var>. The resulting entire polynomial in the frequency variable is approximated on the unit disk by its Taylor polynomial of degree O(log <var>U</var>/log log <var>U</var>). Interpolation at separated real points bounds the polynomial on the disk from its real interval mean square with subpower loss. Evaluating at −<var>ic</var>/2 removes the original weight, and a geometric partition gives the unweighted sum bound.</p>
+<p>This implication concerns a sufficient one-slot estimate. The genuine signed two-slot integral can use cancellation between its coefficients and the kernel. Its power bound, the other original sectors, and the two shared baseline arithmetic inputs remain open.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/blob/main/lean/CentralMellinBand.lean">Finite Lean checks</a> · <a href="../v0.16/notes.html">Outer frequency bound</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>
