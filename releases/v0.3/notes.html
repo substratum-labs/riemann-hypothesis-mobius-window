@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mellin inversion and the limits of frequency separation · Möbius Window Research</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.3</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#inversion">Mellin inversion</a></li><li><a href="#obstruction">Fixed-band obstruction</a></li><li><a href="#same-bin">Same-bin estimate</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 4, 2026</div>
+<h1>Mellin inversion and the limits of frequency separation</h1>
+<p>The original smooth Möbius window now has a standalone Lean proof of Mellin inversion. Two written results clarify where cancellation is needed. Every nontrivial fixed smooth cutoff with a flat passband fails as a standalone estimate. In the arithmetic formulation, a family of same-bin terms does satisfy the required upper bound. The independent exponent 3/4 estimate for the full sum remains open.</p>
+
+<h2 id="inversion">1. Mellin inversion for the original window</h2>
+<p>Let <var>w</var>(<var>u</var>) = ∫<sub>1</sub><sup>2</sup> exp(−<var>u</var>/<var>t</var>) d<var>t</var>/<var>t</var> and <var>K</var><sub>μ</sub>(<var>Y</var>) = ∑<sub>n≥1</sub> μ(<var>n</var>)<var>w</var>(<var>n</var>/<var>Y</var>). The formalization proves the transform of <var>w</var> for Re(<var>s</var>) &gt; 0 and the transform of the actual Möbius sum for Re(<var>s</var>) &gt; 1. For every <var>Y</var> &gt; 0 it verifies the inverse formula on Re(<var>s</var>) = 2, with symbol <var>A</var>(<var>s</var>) = Γ(<var>s</var>)(2<sup>s</sup> − 1)/(<var>s</var>ζ(<var>s</var>)).</p>
+<p>The inversion theorem uses continuity on positive scales and an integrable vertical bound from the gamma recurrence and the absolutely convergent Möbius series. The standalone source imports Mathlib and the axiom audit reports Lean’s standard axioms.</p>
+<p>A separate written estimate pays the high-frequency tail. Reflection and the gamma recurrence give |Γ(2 + <var>it</var>)|² = (1 + <var>t</var>²)π|<var>t</var>|/sinh(π|<var>t</var>|). Since |1/ζ(2 + <var>it</var>)| ≤ ζ(2), the symbol is O(|<var>t</var>|<sup>1/2</sup>e<sup>−π|t|/2</sup>) for |<var>t</var>| ≥ 1. With <var>T</var> = (5/(2π)) log <var>Y</var> + (1/π) log log <var>Y</var>, the two tails cost O(<var>Y</var>²√<var>T</var> e<sup>−πT/2</sup>) = O(<var>Y</var><sup>3/4</sup>). The original square tail has the same budget. The finite signed integral over [−<var>T</var>, <var>T</var>] still requires an independent upper bound.</p>
+
+<h2 id="obstruction">2. A fixed smooth band requires compensation</h2>
+<p>Take a fixed real, even cutoff <var>m</var> equal to one near zero, with <var>m</var> not identically one and <var>h</var>(<var>t</var>) = <var>m</var>(<var>t</var>)<var>A</var>(2 + <var>it</var>) a Schwartz function. Let <var>f</var>(<var>L</var>) = ∫<sub>ℝ</sub> <var>h</var>(<var>t</var>) e<sup>itL</sup> d<var>t</var>. The contribution of this band is <var>Y</var>²<var>f</var>(log <var>Y</var>)/(2π). For each δ &gt; 0, <var>e</var><sup>δL</sup><var>f</var>(<var>L</var>) is unbounded above and below as <var>L</var> tends to infinity.</p>
+<p>For the upper bound, suppose <var>f</var>(<var>L</var>) ≤ <var>C</var>e<sup>−δL</sup> on the positive half-line, increasing <var>C</var> if necessary. The Laplace transform of <var>f</var> there is ∫<sub>ℝ</sub> <var>h</var>(<var>t</var>)/(<var>z</var>−<var>it</var>) d<var>t</var>. It extends across <var>z</var> = 0 by detouring above a small interval where <var>h</var> is holomorphic. The pole <var>t</var> = −<var>iz</var> stays below that detour on the initial right half-plane. Taylor expansion across zero for the Laplace transform of the nonnegative difference <var>C</var>e<sup>−δL</sup> − <var>f</var>(<var>L</var>) then gives a positive exponential moment by monotone convergence. Fourier inversion extends <var>h</var> to a strip above the real axis. Its boundary agreement with the original symbol on an open interval forces equality everywhere by reflection and the identity theorem. That contradicts the choice of the cutoff because the original symbol is nonzero on the initial line. The lower bound follows by reversing the sign.</p>
+<p>In particular the complement must cancel positive excursions of the fixed band on the same scales. This rules out a proof that estimates each such band separately, even when its edges are smooth.</p>
+
+<h2 id="same-bin">3. A same-bin part of the arithmetic remainder</h2>
+<p>In the double Möbius formulation, use the kernel <var>q</var>(<var>v</var>) = ∑<sub>k≥1</sub> <var>U</var>(<var>kv</var>). Here <var>U</var> = (2 + <var>D</var>)(−<var>D</var> − 1/2)(1 + <var>D</var>)<var>V</var> with <var>D</var> = <var>v</var>∂<sub>v</sub>. The function <var>V</var> is obtained from <var>w</var><sub>13</sub>(<var>v</var>) = ∫<sub>1</sub><sup>2</sup>(<var>v</var>/<var>t</var>)<sup>13</sup>e<sup>−v/t</sup> d<var>t</var>/<var>t</var> by subtracting (7 − 3/4)∫<sub>1</sub><sup>∞</sup><var>r</var><sup>−7</sup><var>w</var><sub>13</sub>(<var>v</var>/<var>r</var>) d<var>r</var>/<var>r</var>. The large-<var>v</var> leading term of <var>q</var> is a negative multiple of <var>v</var><sup>−7</sup>.</p>
+<p>Choose a fixed range of <var>a</var>/√<var>Y</var> and <var>b</var>/√<var>Y</var> where the product kernel is negative, and partition the range into O(<var>Y</var><sup>1/12</sup>) bins of width comparable to <var>Y</var><sup>5/12</sup>. On a complete same-bin square the first-order separable approximation to <var>q</var>(<var>ab</var>/<var>Y</var>) gives a negative coefficient times the square of a real Möbius sum. The per-pair error O(<var>Y</var><sup>−1/6</sup>) sums to O(<var>Y</var><sup>3/4</sup>). Intersections with the earlier small-core region have gcd at least a constant times <var>Y</var><sup>1/6</sup> log<sup>4</sup>(2<var>Y</var>), and counting their multiples in the bins gives an absolute cost O(<var>Y</var><sup>3/4</sup>). This settles a same-scale contribution with unsigned mass of order <var>Y</var><sup>11/12</sup>. Cross-bin pairs and the rest of the signed remainder still require a joint estimate.</p>
+<p>Lean checks the finite square and exponent arithmetic. The kernel approximation and the count are written arguments. The baseline still depends on the arithmetic input described in the technical report.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/tree/main/lean">Lean sources and verification instructions</a> · <a href="../../report/technical-report.html">Baseline technical report</a> · <a href="history.jsonl">Versioned event record</a></p>
+</main>
+</div>
+</body>
+</html>

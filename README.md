@@ -14,12 +14,15 @@ The baseline derives bounds for the original window and square cutoff from pinne
 | **Prove the independent $3/4$ bound** | In progress | Replace the shared arithmetic inputs with estimates for the actual Möbius coefficients. Combine the signed terms at the same scale with the original cutoff. |
 | **Work toward the critical line** | Planned | Seek a bound at exponent $1/2+\varepsilon$ for every $\varepsilon>0$. Control the square tail when passing from the truncated sum to the full Möbius window, then use the Mellin transform and the functional equation to connect the estimate to the zeta zeros. |
 
-## Materials in this edition
+## Public materials
 
 | Material | What it covers |
 | :--- | :--- |
 | [Research homepage](https://substratumlabs.ai/riemann-hypothesis-mobius-window/) | An overview of the Möbius-window approach and its three research stages. |
 | [Technical report](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.html) · [PDF](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.pdf) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
+| [December 2026 research update](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.3/notes.html) | Mellin inversion, the fixed-band obstruction, and a same-bin arithmetic estimate. |
+| [Lean sources and verification instructions](lean/README.md) | The standalone original-window inversion and the finite check for the same-bin estimate. |
+| [Proof constellation v0.3](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.3/) · [Versioned event record](releases/v0.3/history.jsonl) | Replay the expanded proof history and inspect what remains open. |
 | [Proof constellation v0.2](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.2/) · [Versioned event record](releases/v0.2/history.jsonl) | A fixed snapshot of the proof dependencies, partial estimates, and obstacles recorded along the way. |
 
 ## Proof constellation

@@ -16,3 +16,6 @@ mkdir -p "$output/report" "$output/releases/v0.2"
 cp .nojekyll index.html "$output/"
 cp report/technical-report.html report/technical-report.pdf report/report.css "$output/report/"
 cp releases/v0.2/index.html releases/v0.2/history.jsonl "$output/releases/v0.2/"
+
+mkdir -p "$output/releases/v0.3"
+cp releases/v0.3/index.html releases/v0.3/history.jsonl releases/v0.3/notes.html "$output/releases/v0.3/"
