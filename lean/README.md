@@ -10,6 +10,8 @@ The examples use Lean 4.37.0-rc1 and mathlib commit `31ce06eaadf4a200c0e1407c5f1
 | [NearbyProductPairs.lean](NearbyProductPairs.lean) | Rational short-bin and error exponents and the finite signed weight-difference identity. |
 | [SemiprimeBins.lean](SemiprimeBins.lean) | The enlarged-bin cutoff and exponent bounds. |
 | [RoughSemiprimes.lean](RoughSemiprimes.lean) | The balanced demand constant and the rational capacity margin. |
+| [SmallPrimeFilter.lean](SmallPrimeFilter.lean) | The exact product identity and the cutoff error exponents. |
+| [FixedSmallPart.lean](FixedSmallPart.lean) | The fixed-part sign identity and rational short-interval margins. |
 
 Run these commands from a directory where you can create a mathlib checkout. Replace the example path with the absolute path to this repository.
 
@@ -24,6 +26,8 @@ lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/le
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/NearbyProductPairs.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/SemiprimeBins.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/RoughSemiprimes.lean
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/SmallPrimeFilter.lean
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/FixedSmallPart.lean
 ```
 
 The written [research update](../releases/v0.3/notes.html) gives the analytic tail estimate, the fixed-band obstruction, and the local arithmetic argument. The independent one-sided estimate remains open.
@@ -33,3 +37,5 @@ The [product-pairing update](../releases/v0.4/notes.html) gives the written supp
 The [nearby-product update](../releases/v0.5/notes.html) gives the written prime counts, old-partner exclusion, and sum of the actual weight differences.
 
 The [rough semiprime update](../releases/v0.6/notes.html) gives the written sieve count, the partner capacities, and their weighted sum.
+
+The [completed semiprime-layer update](../releases/v0.7/notes.html) gives the written filter and the fixed-small-part pairing.

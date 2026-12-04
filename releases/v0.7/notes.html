@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Completing the semiprime layer</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.7</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#filter">An exact small-prime filter</a></li><li><a href="#fixed-part">Keeping the small-prime part fixed</a></li><li><a href="#scope">What remains</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>Completing the semiprime layer</h1>
+<p>All remaining semiprime <var>d</var> terms can now be settled in the retained wide-ratio sector. The <a href="../v0.6/notes.html">previous update</a> covered terms whose prime factors all exceed <var>Y</var><sup>1/2500</sup>. Here we cover the remaining terms by holding their small prime factor fixed during the pairing.</p>
+<h2 id="filter">1. An exact filter on the genuine common divisor</h2>
+<p>In the retained sum the genuine common divisor is <var>g</var> = <var>d</var>²<var>rk</var>, with <var>r</var> dividing <var>m</var> = <var>uv</var> and <var>d</var> coprime to <var>m</var>. Put <var>L</var> = log(2<var>Y</var>). For each prime <var>p</var> up to ⌊(log <var>L</var>)(log log <var>L</var>)⌋, move <var>p</var> from <var>d</var> or <var>r</var> to the unsigned <var>k</var> slot. For <var>p</var> dividing <var>d</var>, the move multiplies <var>k</var> by <var>p</var>². For <var>p</var> dividing <var>r</var>, it multiplies <var>k</var> by <var>p</var>. In both cases the opposite-sign term has exactly the same <var>m</var>, <var>g</var>, and weight. The remaining rows satisfy <var>p</var>² ∤ <var>g</var> for <var>p</var> ∤ <var>m</var> and <var>p</var> ∤ <var>g</var> for <var>p</var> dividing <var>m</var>.</p>
+<p>A missing partner can only come from the numerical cutoffs on <var>d</var>, <var>r</var>, or the spacing <var>d</var>²<var>r</var>. The five boundary strips are paid by the zero moment and variation of the original kernel at the dense end, and by its power decay or divisor estimates at the other edges. The failed pairs cost <var>o</var>(<var>Y</var><sup>3/4</sup>) in total. Previously booked partners can be kept or removed together under the new restrictions.</p>
+<h2 id="fixed-part">2. Keeping the small-prime part fixed</h2>
+<p>For each nonzero term write <var>d</var> = <var>ae</var>, with <var>a</var> the product of all prime factors of <var>d</var> at most <var>Y</var><sup>1/2500</sup>. In a dyadic range <var>D</var> &lt; <var>d</var> ≤ 2<var>D</var>, treat terms with 1 &lt; <var>a</var> ≤ <var>D</var><sup>4/25</sup> and prime <var>e</var>. Keeping <var>a</var> fixed makes the small-prime conditions for old exact partners independent of the choice of rough cofactor. Their numerical restrictions leave at most two usable intervals in <var>d</var>. The earlier rough-product pairs used <var>a</var> = 1.</p>
+<p>Divide each interval into bins of width <var>H</var> = ⌊<var>D</var><sup>81/125</sup>⌋. In a full bin, use <var>apq</var> to pair <var>ae</var>, where <var>p</var> and <var>q</var> are distinct primes above the small-factor threshold, and <var>p</var> lies between <var>D</var><sup>1/100</sup> and <var>D</var><sup>11/400</sup>. Since <var>ap</var> ≤ <var>D</var><sup>3/16</sup>, the inner prime interval clears the Guth–Maynard threshold with exponent margin 1/12000. Summing over <var>p</var> supplies at least (log(11/4)−<var>o</var>(1))<var>H</var>/(<var>a</var> log(<var>D</var>/<var>a</var>)) candidates, strictly more than the demand. Each partner has the opposite Möbius sign and the same canonical small-prime part, so each booking is unique. <a href="https://annals.math.princeton.edu/2026/203-2/p06">Guth–Maynard, short-interval prime count</a>.</p>
+<p>The actual weight differences and incomplete bins cost O(<var>Y</var><sup>11718/15625</sup> log⁴ <var>Y</var>) = <var>o</var>(<var>Y</var><sup>3/4</sup>) after summation at the same scale. The extra logarithm comes from summing the fixed-part estimates with weight 1/<var>a</var>.</p>
+<h2 id="scope">3. What remains</h2>
+<p>Every nonrough semiprime in the retained sector has exactly one small prime factor: two such factors would put <var>d</var> below its original lower cutoff. Thus the previous rough estimate and the fixed-part estimate together settle the full semiprime layer in this sector. The higher-factor terms, other sectors, and the independent full-window estimate remain open. Lean checks the product identity, cutoff exponents, and finite sign algebra. The pairing, counts, and boundary estimates are written arguments.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/tree/main/lean">Lean sources</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>
