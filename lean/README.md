@@ -22,6 +22,7 @@ The examples use Lean 4.37.0-rc1 and mathlib commit `31ce06eaadf4a200c0e1407c5f1
 | [RoughQuinticLayer.lean](RoughQuinticLayer.lean) | Rolle's theorem for derivative zeros, monotone pairing, and the middle-scale margin and cost comparisons. |
 | [RoughSixPrimeLayer.lean](RoughSixPrimeLayer.lean) | Actual donor debits and the rational window and total-error exponents. |
 | [rough_six_prime_capacity.py](rough_six_prime_capacity.py) | Exact rational capacity checks for all four matchings. |
+| [RoughRowObstruction.lean](RoughRowObstruction.lean) | The real moment sign, exponent gap, and lower bound on the signed residual. |
 
 Run these commands from a directory where you can create a mathlib checkout. Replace the example path with the absolute path to this repository.
 
@@ -48,6 +49,7 @@ lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/le
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/RoughSixPrimeLayer.lean
 python3 /path/to/riemann-hypothesis-mobius-window/lean/rough_triple_capacity.py
 python3 /path/to/riemann-hypothesis-mobius-window/lean/rough_six_prime_capacity.py
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/RoughRowObstruction.lean
 ```
 
 The written [research update](../releases/v0.3/notes.html) gives the analytic tail estimate, the fixed-band obstruction, and the local arithmetic argument. The independent one-sided estimate remains open.
@@ -67,3 +69,5 @@ The [rough four-prime update](../releases/v0.9/notes.html) gives the two directe
 The [rough five-prime update](../releases/v0.10/notes.html) gives the written variation bound and the full five-prime settlement. The exact script includes all of these capacity tables.
 
 The [rough six-prime update](../releases/v0.11/notes.html) gives the uniform count in a fixed product bin and the four matching steps.
+
+The [rough-row obstruction update](../releases/v0.12/notes.html) gives the analytic density and its application to an actual positive block.

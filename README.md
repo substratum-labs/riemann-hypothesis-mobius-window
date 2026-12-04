@@ -20,6 +20,8 @@ The baseline derives bounds for the original window and square cutoff from pinne
 | :--- | :--- |
 | [Research homepage](https://substratumlabs.ai/riemann-hypothesis-mobius-window/) | An overview of the Möbius-window approach and its three research stages. |
 | [Technical report](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.html) · [PDF](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.pdf) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
+| [A limit of pairing within rough rows](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.12/notes.html) | A complete rough block whose net contribution exceeds the target budget. |
+| [Proof constellation v0.12](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.12/) · [Versioned event record](releases/v0.12/history.jsonl) | Replay the full-weight obstruction to settling these rows in isolation. |
 | [Settling the rough six-prime layer](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.11/notes.html) | Last-prime counts in each product bin, one joint debit for old partners, and the full rough six-prime estimate. |
 | [Proof constellation v0.11](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.11/) · [Versioned event record](releases/v0.11/history.jsonl) | Replay the exceptional-set transfer and the complete rough six-prime settlement. |
 | [Settling the rough five-prime layer](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.10/notes.html) | Zero positive error on monotone moves, bounded curvature near stationary points, and the full rough five-prime estimate. |

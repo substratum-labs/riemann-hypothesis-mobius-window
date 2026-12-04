@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A limit of pairing within rough rows</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.12</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#rows">Actual rows</a></li><li><a href="#moment">The signed density and the kernel moment</a></li><li><a href="#scope">Consequence for the matching route</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>A limit of pairing within rough rows</h1>
+<p>A family of actual outer rows contributes at least a positive constant times <var>Y</var><sup>31/40</sup>/(log <var>Y</var>)³ after summing the full signed rough divisor population. Settling that family on its own would exceed the <var>Y</var><sup>3/4</sup> error budget.</p>
+<h2 id="rows">1. Actual rows</h2>
+<p>In the retained wide-ratio sector put <var>M</var> = <var>Y</var><sup>7/10</sup>, <var>P</var> = <var>Y</var><sup>3/500</sup>, and <var>r</var> = <var>k</var> = 1. Choose <var>u</var> prime in the interval from 0.7 to 0.75 times √(<var>M</var>/<var>P</var>), and <var>v</var> a product of two different primes in the interval from 0.9 to 1 times √(<var>MP</var>). Choose the smaller prime in <var>v</var> between <var>Y</var><sup>0.15</sup> and <var>Y</var><sup>0.16</sup>. All three primes exceed the upper divisor cutoff <var>Y</var><sup>19/250</sup>, and the outer sign is μ(<var>u</var>)μ(<var>v</var>) = −1. The ordinary prime number theorem gives at least a constant times <var>M</var>/(log <var>Y</var>)² such rows.</p>
+<h2 id="moment">2. The signed density and the kernel moment</h2>
+<p>Write <var>Z</var> = (<var>Y</var>/(<var>uv</var>))<sup>1/4</sup> and <var>L</var> = log(2<var>Y</var>). The original divisor kernel on <var>Z</var>/<var>L</var> ≤ <var>d</var> ≤ <var>ZL</var> is Φ((<var>d</var>/<var>Z</var>)²), with both smooth cutoffs equal to one. The tails are <span>O(<var>ZL</var><sup>−27</sup>)</span>. For divisors whose prime factors exceed <var>P</var><sub>s</sub> = <var>Y</var><sup>1/2500</sup>, expand μ into distinct ordered prime tuples with weight (−1)<sup><var>j</var></sup>/<var>j</var>!. The tuple length is bounded. Coordinatewise prime number theorem replacement and partial summation give an error <span>o(<var>Z</var>/<var>L</var>)</span>. In the continuous sum, the convolution of the logarithmic prime densities over all tuple lengths has signed density −ρ(log <var>d</var>/log <var>P</var><sub>s</sub> − 1)/log <var>d</var>, where ρ is the Dickman function. This follows from the delay equation <var>x</var>ρ′(<var>x</var>) = −ρ(<var>x</var> − 1), with ρ = 1 on [0, 1].</p>
+<p>The resulting row is asymptotic to −(<var>Z</var>/log <var>Z</var>)ρ(373/2)<var>J</var> before applying the outer sign. Since Φ(<var>z</var>) = <var>q</var>(<var>z</var>²), the moment <var>J</var> = ∫ Φ(<var>t</var>²) d<var>t</var> over positive <var>t</var> equals one quarter of the original lattice kernel’s Mellin transform at 1/4. With the retained kernel the transform is ζ(<var>s</var>)(2−<var>s</var>)(<var>s</var>−1/2)(1−<var>s</var>)(3/4−<var>s</var>)Γ(<var>s</var>+13)(2<sup><var>s</var></sup>−1)/((7−<var>s</var>)<var>s</var>). At 1/4 the zeta factor and <var>s</var>−1/2 are negative and every other factor is positive. Thus <var>J</var> and ρ(373/2) are both positive. The outer minus sign gives the stated positive block.</p>
+<h2 id="scope">3. Consequence for the matching route</h2>
+<p>Decompose the block into a matched part and its actual signed residual. An upper bound of O(<var>Y</var><sup>3/4</sup>) on the matched part leaves the residual at least as large as the full block minus that budget. This holds even if the matching may cross bins within the same rough row. The earlier layer estimates remain valid. Closing this block requires including other outer rows, nonrough divisors, or other values of <var>r</var> and <var>k</var> in the same signed estimate. The overall upper bound and both shared arithmetic inputs remain open.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/blob/main/lean/RoughRowObstruction.lean">Finite Lean checks</a> · <a href="../v0.11/notes.html">Six-prime estimate</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>
