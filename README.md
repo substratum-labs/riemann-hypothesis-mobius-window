@@ -20,6 +20,8 @@ The baseline derives bounds for the original window and square cutoff from pinne
 | :--- | :--- |
 | [Research homepage](https://substratumlabs.ai/riemann-hypothesis-mobius-window/) | An overview of the Möbius-window approach and its three research stages. |
 | [Technical report](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.html) · [PDF](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.pdf) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
+| [Settling the long free factor](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.19/notes.html) | The exact short-factor convolution, a vanishing moment, and the genuine lattice error. |
+| [Proof constellation v0.19](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.19/) · [Versioned event record](releases/v0.19/history.jsonl) | Replay the long-free-factor estimate and its remaining signed block. |
 | [Localizing the reciprocal square scale](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.18/notes.html) | Simultaneous physical and frequency cutoffs with exact same-spacing cancellation. |
 | [Proof constellation v0.18](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.18/) · [Versioned event record](releases/v0.18/history.jsonl) | Replay the reciprocal-series localization and coefficient identity. |
 | [The central Mellin band and the one-slot test](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.17/notes.html) | A Gaussian contour estimate and a conditional implication for the Mertens function. |

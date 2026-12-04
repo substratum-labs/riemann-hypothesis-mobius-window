@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settling the long free factor</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.19</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#moment">The vanishing moment</a></li><li><a href="#factor">The exact short-factor expansion</a></li><li><a href="#grid">The physical grid and the remainder</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>Settling the long free factor</h1>
+<p>A short-factor expansion of the genuine square-band sum produces two signed factors and one free factor. When the product of the two signed factors is at most <var>Y</var><sup>1/20−1/100000</sup>, the free factor can be summed within the original power budget, for all original outer rows and divisors.</p>
+<h2 id="moment">1. The vanishing moment</h2>
+<p>Normalize the previous Gaussian filter by its value at 1/2. Extending its center integral to the full real axis and shifting the Gaussian contour gives exactly one; only an exponentially small center tail is removed. Thus normalization costs less than the existing error budget on the physical rows and makes the square-scale moment of the remaining kernel exactly zero. On the original finite square band, the two omitted parts of this integral still have to be paid. The left and right Mellin shifts from the previous update give the required bounds on these parts.</p>
+<h2 id="factor">2. The exact short-factor expansion</h2>
+<p>Let μ<sub><var>Z</var></sub> be μ restricted to integers at most <var>Z</var> = ⌈<var>Y</var><sup>19/500</sup>⌉. Write <span>δ − 1 ∗ μ<sub><var>Z</var></sub></span> using Dirichlet convolution and its unit δ. Its coefficients vanish up to <var>Z</var>, so the square of this difference vanishes up to <var>Z</var>². Multiplication by μ gives μ − 2μ<sub><var>Z</var></sub> + 1 ∗ μ<sub><var>Z</var></sub> ∗ μ<sub><var>Z</var></sub>. Every retained square divisor <var>n</var> in the previous update satisfies <var>Z</var> &lt; <var>n</var> ≤ <var>Z</var>². Thus μ(<var>n</var>) is exactly minus the sum of μ(<var>a</var>)μ(<var>c</var>) over <var>acℓ</var> = <var>n</var> with <var>a,c</var> ≤ <var>Z</var>. The identity also holds at nonsquarefree integers, so no extra squarefree condition is imposed on the three factors.</p>
+<h2 id="grid">3. The physical grid and the remainder</h2>
+<p>For each real outer row, fix <var>a,c,r</var> and expand the free-factor coprimality condition into divisors <var>q</var> of the actual outer product. On each <var>q</var>-grid, compare the signed kernel with its integral using bounded variation. The sum of the continuous density factors is ∏<sub><var>p</var>∣<var>uv</var></sub>(1−1/<var>p</var>), so summing the finite-window integrals requires no extra divisor-count loss. The continuous tails cost O(<var>Y</var><sup>1499/2000</sup> log² <var>Y</var>). The count of signed pairs with <var>ac</var> ≤ <var>Y</var><sup>1/20−1/100000</sup> and the grid variations give a second error strictly below <var>Y</var><sup>3/4</sup>.</p>
+<p>The surviving pairs have both signed factors larger than a constant times <var>Y</var><sup>0.01199</sup>, with <var>ℓ</var> at most a constant times <var>Y</var><sup>0.02601</sup>/√<var>r</var>. Their joint estimate, the full independent bound, and the two shared arithmetic inputs remain open.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/blob/main/lean/LongFreeFactor.lean">Finite Lean checks</a> · <a href="../v0.18/notes.html">Reciprocal square-scale reduction</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>
