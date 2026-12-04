@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Completing the screened lattice sum</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.14</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#moment">The completed lattice moment</a></li><li><a href="#endpoints">Actual cutoff and sieve terms</a></li><li><a href="#complement">The smaller-prime complement</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>Completing the screened lattice sum</h1>
+<p>In the same rough block as the previous update, summing all <var>k</var> reverses the sign. The completed block has a positive main term of size <var>E</var><sub><var>P</var></sub><var>Y</var><sup>31/40</sup>/(log <var>Y</var>)³, where <var>E</var><sub><var>P</var></sub> is the small-prime sieve product. The genuine smaller-prime divisor terms then cancel this main term to arbitrary logarithmic precision.</p>
+<h2 id="moment">1. The completed lattice moment</h2>
+<p>Let <var>F</var>(<var>h</var>) = Σ<sub><var>k</var>≥1</sub> Φ(<var>kh</var>). The even-grid Poisson estimate makes <var>F</var> smaller than any power near zero, and its large-argument bound is O(<var>h</var><sup>−14</sup>). The Mellin transform of <var>F</var> equals ζ(<var>s</var>) times the transform of Φ. The zero moment of Φ cancels the pole at 1. Thus the quadratic-scale integral of <var>F</var> equals ζ(1/2) times the positive quarter moment used in the previous update. This new moment is negative.</p>
+<p>On these rows the original screen imposes <var>p</var>² ∤ <var>k</var> for every prime <var>p</var> ≤ <var>P</var>, with <var>P</var> the small-prime cutoff. If <var>Q</var> is the product of those primes, the exact completed screened kernel is Σ<sub><var>j</var>∣<var>Q</var></sub> μ(<var>j</var>)<var>F</var>(<var>j</var>²<var>h</var>), and the quadratic moment acquires the positive factor <var>E</var><sub><var>P</var></sub> = ∏<sub><var>p</var>≤<var>P</var></sub>(1−1/<var>p</var>).</p>
+<h2 id="endpoints">2. Actual cutoff and sieve terms</h2>
+<p>For each sieve divisor <var>j</var>, the divisor scale is √(<var>T</var>/<var>r</var>)/<var>j</var>, with the actual hard endpoints and both smooth caps retained. Apply the three signed prime-density replacements at this scale. For <var>j</var> ≤ √log(2<var>Y</var>), the temporary central interval fits inside the original endpoints for the full retained range of <var>r</var>. For larger <var>j</var>, the estimate uses the shifted physical interval. Only after taking all three signed densities do we bound the tail of the sieve divisors by a reciprocal sum.</p>
+<p>The negative lattice moment times the three negative rough densities gives a positive main term for the full block. On the same rough support the added tuples are exactly those with <var>k</var> beyond the short cutoff or <var>rk</var> beyond the retained short-product cutoff. Their contribution is the original short-block deficit with its sign reversed, plus the full-block positive excess.</p>
+<h2 id="complement">3. The smaller-prime complement</h2>
+<p>On the same outer domain, the original screen already removes every divisor <var>d</var> with a prime factor at most <var>P</var>. Add all actual terms with least prime greater than <var>P</var> and at most <var>Y</var><sup>1/2500</sup>. The Möbius sum restricted to primes above <var>P</var> is exactly the sum of ordinary Mertens sums over dilations by integers composed only of primes at most <var>P</var>. The local coefficient identity is the vanishing sum of Möbius values on the powers of each screened prime.</p>
+<p>Split those dilations at the square root of the summation endpoint. The classical Mertens estimate covers the shorter dilations, and a reciprocal tail estimate covers the rest. Partial summation with the true kernel, caps, and both divisor endpoints then bounds the whole screened block by O<sub><var>A</var></sub>(<var>Y</var><sup>31/40</sup>/(log <var>Y</var>)<sup><var>A</var></sup>) for every fixed <var>A</var>. Thus the added smaller-prime terms cancel the positive excess to that precision. A power saving of <var>Y</var><sup>1/40</sup> is still needed for the target exponent, and the other outer sectors remain open.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/blob/main/lean/FullGridCompensation.lean">Finite Lean checks</a> · <a href="../v0.13/notes.html">Joint rough-row estimate</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>
