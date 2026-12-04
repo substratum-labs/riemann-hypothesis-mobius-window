@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nearby products settle the prime layer</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.5</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#capacity">Short-interval capacity</a></li><li><a href="#weights">Original weight differences</a></li><li><a href="#remaining">Remaining arithmetic</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>Nearby products settle the prime layer</h1>
+<p>Distinct products of two primes now absorb the entire remaining prime <var>d</var> layer in the retained wide-ratio sector. The pairing also covers the prime terms isolated in the <a href="../v0.4/notes.html#prime-terms">same-product obstruction</a>. Its two terms have nearby actual products and opposite signs, and the resulting difference in original weights has a power saving.</p>
+<h2 id="capacity">1. Short-interval capacity</h2>
+<p>Fix the genuine <var>u,v,r,k</var> slots from the previous reduction, set <var>m</var> = <var>uv</var> and <var>T</var> = √(<var>Y</var>/<var>m</var>), and work at a dyadic scale <var>D</var> &lt; <var>d</var> ≤ 2<var>D</var>. The numeric cutoffs give an interval in <var>d</var>. Among squarefree candidates that are coprime to <var>m</var> and have every prime factor above <var>Y</var><sup>1/2500</sup>, earlier pairings remove at most one interval, or all or none. To see this, recover the moved prime from <var>k</var>. It is the unique squared prime in the first type of partner or gcd(<var>k,m</var>) in the second type. The inverse move fixes the small-prime conditions independently of the candidate. Its numerical cutoffs are interval constraints on <var>d</var>.</p>
+<p>In a complete bin of length <var>H</var> = ⌊<var>D</var><sup>16/25</sup>⌋, pair a prime <var>d</var> with an unused product <var>pq</var> of two primes in the same bin. Take <var>D</var><sup>1/100</sup> &lt; <var>p</var> ≤ <var>D</var><sup>7/200</sup>. The window for <var>q</var> has a fixed power margin above the 5/8 threshold, since 16/25 − 5/8 − (3/8)(7/200) = 3/1600. The unconditional short-interval prime number theorem therefore supplies at least (1−<var>o</var>(1))<var>H</var>/(<var>p</var> log <var>D</var>) choices per <var>p</var>. Ordinary prime counting by partial summation gives ∑<sub>p</sub>1/<var>p</var> → log(7/2) &gt; 1. Removing prime factors of <var>m</var> changes the count by a lower-order amount. Each candidate has a unique smaller prime <var>p</var>, so the candidates outnumber the primes in the bin and each partner can be used once. <a href="https://numdam.org/item/ASNSP_1984_4_11_4_529_0/">Perelli–Pintz–Salerno, Bombieri’s theorem in short intervals</a>.</p>
+<h2 id="weights">2. Original weight differences</h2>
+<p>The signs differ only in μ(<var>d</var>), because the other four slots stay fixed. The difference in the two original weights is bounded by a constant times (<var>H</var>/<var>D</var>)<var>E</var>(<var>h</var>), with <var>h</var> = <var>D</var>²<var>rk</var>/<var>T</var> and <var>E</var>(<var>z</var>) = min(<var>z</var><sup>26</sup>,<var>z</var><sup>−14</sup>). This follows from the derivative bound on the original kernel. The paired terms and the few incomplete boundary bins together cost O(<var>D</var><sup>16/25</sup><var>E</var>(<var>h</var>)) for each fixed row and dyadic scale.</p>
+<p>Summing over <var>k</var> uses ∑<sub>k≥1</sub><var>E</var>(<var>kz</var>) ≪ 1/<var>z</var>. The lower spacing cutoff <var>K</var><sub>−</sub> = <var>Y</var><sup>3/20−1/500</sup> gives <var>D</var> ≫ √(<var>K</var><sub>−</sub>/<var>r</var>) for every active dyadic scale. Summing those scales, then the retained divisors <var>r</var> and the actual <var>u,v</var> rows, gives O(<var>Y</var><sup>9367/12500</sup> log³ <var>Y</var>) = <var>o</var>(<var>Y</var><sup>3/4</sup>). The error includes the original weights at both actual products and the boundary bins.</p>
+<h2 id="remaining">3. Remaining arithmetic</h2>
+<p>The prime terms and their selected partners can now be removed from this signed sector with the stated error. The unused composite terms and the other sectors still need bounds. The independent exponent 3/4 estimate for the full window remains open. Lean checks the rational margins and the finite signed weight identity. The short-interval counts, exclusion of old partners, and weighted summation are written arguments.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/blob/main/lean/NearbyProductPairs.lean">Lean check</a> · <a href="../../report/technical-report.html">Baseline technical report</a> · <a href="history.jsonl">Versioned event record</a></p>
+</main>
+</div>
+</body>
+</html>

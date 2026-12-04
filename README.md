@@ -20,6 +20,8 @@ The baseline derives bounds for the original window and square cutoff from pinne
 | :--- | :--- |
 | [Research homepage](https://substratumlabs.ai/riemann-hypothesis-mobius-window/) | An overview of the Möbius-window approach and its three research stages. |
 | [Technical report](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.html) · [PDF](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.pdf) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
+| [Nearby products settle the prime layer](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.5/notes.html) | A short-interval pairing with the actual weight error below the three-quarters budget in the retained sector. |
+| [Proof constellation v0.5](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.5/) · [Versioned event record](releases/v0.5/history.jsonl) | Replay the nearby-product estimate and the steps that led to it. |
 | [Exact product pairing and the surviving prime terms](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.4/notes.html) | Disjoint exact cancellations and a prime-layer obstruction within the retained signed sum. |
 | [Proof constellation v0.4](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.4/) · [Versioned event record](releases/v0.4/history.jsonl) | Replay three new nodes on the grid reduction, exact pairing, and prime terms. |
 | [December 2026 research update](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.3/notes.html) | Mellin inversion, the fixed-band obstruction, and a same-bin arithmetic estimate. |
