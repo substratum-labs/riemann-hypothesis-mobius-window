@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A signed estimate across rough rows</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.13</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#block">The selected block</a></li><li><a href="#density">The three signed densities</a></li><li><a href="#scope">Returning to the original scale</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>A signed estimate across rough rows</h1>
+<p>A complete rough block in the retained wide-ratio sector has a negative signed total. It contains the prime–semiprime rows whose positive contribution prevented an upper bound by matching within those rows.</p>
+<h2 id="block">1. The selected block</h2>
+<p>Keep the original outer domain <var>M</var>/2 &lt; <var>uv</var> ≤ <var>M</var> and <var>P</var> ≤ <var>v</var>/<var>u</var> ≤ 2<var>P</var>, where <var>M</var> = <var>Y</var><sup>7/10</sup> and <var>P</var> = <var>Y</var><sup>3/500</sup>. Require every prime factor of <var>uv</var> to exceed <var>Y</var><sup>1/50000</sup> and every prime factor of <var>d</var> to exceed <var>Y</var><sup>1/2500</sup>. Take <var>k</var> ≤ <var>c</var><sub>*</sub><var>Y</var><sup>1/10000</sup> for a sufficiently small fixed <var>c</var><sub>*</sub>, and <var>rk</var> ≤ <var>Y</var><sup>1/20</sup> log<sup>6</sup>(2<var>Y</var>).</p>
+<p>For squarefree <var>r</var> dividing <var>uv</var>, coprimality determines a unique split <var>r</var> = <var>r</var><sub>1</sub><var>r</var><sub>2</sub> with <var>u</var> = <var>r</var><sub>1</sub><var>a</var> and <var>v</var> = <var>r</var><sub>2</sub><var>b</var>. On the nonzero terms the resulting sign is μ(<var>a</var>)μ(<var>b</var>)μ(<var>d</var>). The original small-prime screen restricts only <var>k</var> in these rows.</p>
+<h2 id="density">2. The three signed densities</h2>
+<p>For each slot, expand its signed rough population into ordered prime tuples and use the ordinary prime number theorem coordinate by coordinate. The continuous signed density of a slot with roughness cutoff <var>z</var>, at <var>x</var>, is −ρ(log <var>x</var>/log <var>z</var> − 1)/log <var>x</var>, where ρ is the Dickman function. Repeated or shared primes and primes dividing the fixed tags contribute a power-saving error: their integer counts are charged by the corresponding square divisibility, common divisibility, or fixed-tag reciprocal sums.</p>
+<p>With <var>T</var> = √(<var>Y</var>/<var>uv</var>) and <var>Z</var> = √(<var>T</var>/(<var>rk</var>)), use the inner variable <var>t</var> = <var>d</var>/<var>Z</var>. The lower cutoff remains in the kernel as ρ<sub>−</sub>(<var>t</var>²/λ), where λ = <var>kK</var><sub>*</sub>/<var>T</var> ≤ <var>c</var><sub>*</sub> and <var>K</var><sub>*</sub> = <var>Y</var><sup>1499/10000</sup>. The kernel moment without this lower cutoff is the positive quarter Mellin moment calculated in the preceding update. The removed moment is O(<var>c</var><sub>*</sub><sup>53/2</sup>), by the small-argument bound for the actual kernel. The two tails of the temporary logarithmic interval for <var>t</var> are smaller than the signed leading scale. Thus the inner continuous integral with the sign removed is uniformly positive.</p>
+<p>Keep that inner integral as an actual function of <var>uv</var> while replacing the outer prime measures. Its derivative with respect to log(<var>uv</var>) has the same bound as the integral, including the derivative of the lower cutoff. The product and ratio conditions give an interval for each individual prime coordinate. The combined prime replacement error is smaller than the signed leading scale, with the inner integral still inside both outer integrals.</p>
+<h2 id="scope">3. Returning to the original scale</h2>
+<p>The three signed densities give a negative integral for each allowed <var>r</var>, <var>k</var>, and split of <var>r</var>. The squarefree <var>k</var> alone in the <var>r</var> = 1 part give a total upper bound of −<var>cY</var><sup>31/40+1/20000</sup>/(log <var>Y</var>)³ for the selected block. This calculation uses the complete rough population on each selected row; earlier matches inside those same rows are replaced by this estimate. The original smooth window, signs, and common value of <var>Y</var> are preserved.</p>
+<p>The complement includes smaller prime factors, larger <var>k</var>, and products <var>rk</var> beyond the selected range. Other original sectors and both shared baseline arithmetic inputs remain. Lean checks the finite sign and scale implications; the prime-measure replacement and signed integral are written arguments.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/blob/main/lean/JointRoughRows.lean">Finite Lean checks</a> · <a href="../v0.12/notes.html">The earlier obstruction</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>
