@@ -15,6 +15,8 @@ The examples use Lean 4.37.0-rc1 and mathlib commit `31ce06eaadf4a200c0e1407c5f1
 | [BracketingWeights.lean](BracketingWeights.lean) | Conditional affine cancellation and the quadratic bound. |
 | [RoughTripleLayer.lean](RoughTripleLayer.lean) | The two-neighbor injection and the endpoint and global exponent comparisons. |
 | [rough_triple_capacity.py](rough_triple_capacity.py) | Exact rational demand and reserve certificates, including a 0.31-unit uniform final margin. |
+| [DirectedPartners.lean](DirectedPartners.lean) | One-sided Taylor comparison, exact fractional debit, and conditional Hall injection. |
+| [RoughFourPrimeLayer.lean](RoughFourPrimeLayer.lean) | The two-component end budgets, actual donor debit, and rational exponent and capacity checks. |
 
 Run these commands from a directory where you can create a mathlib checkout. Replace the example path with the absolute path to this repository.
 
@@ -33,6 +35,8 @@ lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/le
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/FixedSmallPart.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/BracketingWeights.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/RoughTripleLayer.lean
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/DirectedPartners.lean
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/RoughFourPrimeLayer.lean
 python3 /path/to/riemann-hypothesis-mobius-window/lean/rough_triple_capacity.py
 ```
 
@@ -47,3 +51,5 @@ The [rough semiprime update](../releases/v0.6/notes.html) gives the written siev
 The [completed semiprime-layer update](../releases/v0.7/notes.html) gives the written filter and the fixed-small-part pairing.
 
 The [rough triple update](../releases/v0.8/notes.html) gives the written sieve, full-grid estimate, and original-window summation.
+
+The [rough four-prime update](../releases/v0.9/notes.html) gives the two directed payments and the full prime-count bound. The exact rational script includes both rough layers.

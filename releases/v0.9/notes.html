@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settling the rough four-prime layer</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.9</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#direction">One-sided partners</a></li><li><a href="#count">Counting all four-prime terms</a></li><li><a href="#debit">Credit only actual partners</a></li><li><a href="#scope">Remaining estimates</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>Settling the rough four-prime layer</h1>
+<p>All remaining rough squarefree four-prime terms in the retained wide-ratio sector can now be settled at the original scale <var>Y</var>. A term is rough here when all its primes exceed <var>Y</var><sup>1/2500</sup>. The construction also supplies a new payment for the full rough triple layer. It uses the same smooth grid representation as the <a href="../v0.8/notes.html">previous update</a>.</p>
+<h2 id="direction">1. Choose partners by the signed slope</h2>
+<p>At fixed outer indices, let <var>g</var> be the grid weight including the sign of a source term. If <var>g</var>′(<var>d</var>) is nonnegative, request an opposite-sign donor in a box to the right of <var>d</var>; otherwise request one to the left. For the assigned donor <var>e</var>, the linear term in <var>g</var>(<var>d</var>)−<var>g</var>(<var>e</var>) is nonpositive. Taylor's formula then gives a quadratic upper error with one distinct donor per source.</p>
+<p>Hall's condition is proved on contiguous components of the requested bins. All sources requesting one component lie inside it or in the two bins just outside it. A fixed number of bins at each end supplies enough surplus to cover those extra requests. This works even when the requested direction varies within one bin.</p>
+<h2 id="count">2. Bound all four-prime counts</h2>
+<p>Fix the three smaller primes in the bin (<var>x</var>, <var>x</var>+⌊<var>x</var><sup>83/100</sup>⌋]. Their product is <var>x</var><sup><var>S</var></sup>. Because the last prime is largest, <var>S</var> is at most 3/4 up to a uniform vanishing error, and each smaller exponent is at most 1−<var>S</var> up to the same error. Use the short-interval prime asymptotic for <var>S</var> ≤ 3/5. For <var>S</var> &gt; 3/5 the Brun–Titchmarsh upper bound applies even in the shortest windows. Its normalized factor is 2/(83/100−<var>S</var>). The rational grid certificate enforces the ordering constraints and uses upper endpoints in these factors. <a href="https://annals.math.princeton.edu/2026/203-2/p06">Guth–Maynard</a> · <a href="https://personal.science.psu.edu/rcv4/personal/Publications/large_sieve.pdf#page=3">Montgomery–Vaughan, equation (1.12)</a>.</p>
+<h2 id="debit">3. Credit the actual deleted four-prime terms</h2>
+<p>First settle the rough triple layer using only full, distinct four-prime donors. The previous triple upper bound and the new one-donor requirement leave at least 2.11 normalized units of spare capacity before the uniform asymptotic errors. Each matched triple uses one whole four-prime term. The lower bound on remaining triples comes from a short-interval prime count, after deducting an upper bound on earlier semiprime bookings.</p>
+<p>For the next matching, take fresh donors with five, seven, nine, or eleven prime factors. Its capacity comparison adds the lower bound on triples to the available odd reserve, then subtracts the upper count for all four-prime terms. The nine certified parameter ranges have at least 0.70 units of margin. In a component of requested bins, credit only the triples sufficiently far from both ends. Their four-prime donors must actually lie inside the component because the first matching moves at most 64 bins. The surplus of a longer component covers the two strips whose debit cannot be credited. Both assignments are injective within each real outer slot.</p>
+<h2 id="scope">4. Error and remaining work</h2>
+<p>After summing the two one-sided comparisons, the original-scale error is O(<var>Y</var><sup>749567/1000000</sup> log² <var>Y</var>). The finitely many end bins have separate bounds. Higher-factor terms, other sectors, and the full independent 3/4 bound remain open. The baseline still uses both shared arithmetic inputs.</p>
+<p>Lean checks arithmetic budgets, the signed Taylor implication, the finite Hall implication, and the use of the actual debit under stated count bounds. Python checks the integral bounds with exact fractions. The prime counting, uniformity and component bookkeeping are written arguments. <a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/tree/main/lean">Lean and capacity certificates</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>
