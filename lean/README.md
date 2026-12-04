@@ -28,6 +28,7 @@ The examples use Lean 4.37.0-rc1 and mathlib commit `31ce06eaadf4a200c0e1407c5f1
 | [CompleteSquarefreeRow.lean](CompleteSquarefreeRow.lean) | Local sieve coefficients and rational endpoint and scale calculations. |
 | [OuterFrequencyBudget.lean](OuterFrequencyBudget.lean) | Phase expansion, polynomial lengths, and rational power comparisons. |
 | [CentralMellinBand.lean](CentralMellinBand.lean) | The compact rectangle, the Gaussian contour exponents, and the conditional Mertens exponent. |
+| [ReciprocalScaleBudget.lean](ReciprocalScaleBudget.lean) | Rational contour exponents, the square-scale interval, and the local sign cancellation. |
 
 Run these commands from a directory where you can create a mathlib checkout. Replace the example path with the absolute path to this repository.
 
@@ -60,6 +61,7 @@ lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/le
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/CompleteSquarefreeRow.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/OuterFrequencyBudget.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/CentralMellinBand.lean
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/ReciprocalScaleBudget.lean
 ```
 
 The written [research update](../releases/v0.3/notes.html) gives the analytic tail estimate, the fixed-band obstruction, and the local arithmetic argument. The independent one-sided estimate remains open.
@@ -91,3 +93,5 @@ The [complete squarefree row update](../releases/v0.15/notes.html) gives the ari
 The [outer Fourier bound](../releases/v0.16/notes.html) gives the smoothing, coprimality truncation, and uniform mean square estimates for the actual sector.
 
 The [central Mellin band update](../releases/v0.17/notes.html) gives the finite-rectangle proof and the unit-frequency interpolation argument.
+
+The [reciprocal square-scale update](../releases/v0.18/notes.html) gives the simultaneous cutoffs and exact coefficient recombination.

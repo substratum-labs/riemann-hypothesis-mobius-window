@@ -20,6 +20,8 @@ The baseline derives bounds for the original window and square cutoff from pinne
 | :--- | :--- |
 | [Research homepage](https://substratumlabs.ai/riemann-hypothesis-mobius-window/) | An overview of the Möbius-window approach and its three research stages. |
 | [Technical report](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.html) · [PDF](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.pdf) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
+| [Localizing the reciprocal square scale](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.18/notes.html) | Simultaneous physical and frequency cutoffs with exact same-spacing cancellation. |
+| [Proof constellation v0.18](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.18/) · [Versioned event record](releases/v0.18/history.jsonl) | Replay the reciprocal-series localization and coefficient identity. |
 | [The central Mellin band and the one-slot test](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.17/notes.html) | A Gaussian contour estimate and a conditional implication for the Mertens function. |
 | [Proof constellation v0.17](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.17/) · [Versioned event record](releases/v0.17/history.jsonl) | Replay the fixed-height estimate and the unit-frequency test. |
 | [Bounding the outer high frequencies](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.16/notes.html) | A power budget for the two Fourier tails with the genuine Möbius coefficients retained. |

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Localizing the reciprocal square scale</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.18</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#filter">The height filter</a></li><li><a href="#scale">The reciprocal square scale</a></li><li><a href="#coefficients">The same-spacing coefficients</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>Localizing the reciprocal square scale</h1>
+<p>On the original wide-ratio sector, the reciprocal zeta series can be restricted to actual square multipliers near the physical scale selected by the original product window. The original outer Fourier cutoff and a Mellin height filter hold in the same signed expression.</p>
+<h2 id="filter">1. The height filter</h2>
+<p>With <var>L</var> = log(2<var>Y</var>) and <var>c</var> = 1/2 + 1/<var>L</var>, use the holomorphic Gaussian mass <var>E</var>(<var>s</var>) obtained by integrating exp(10<sup>−9</sup><var>L</var>(<var>s</var> − <var>c</var> − <var>iv</var>)²) over centers <var>v</var> in [−6000, 6000], with the unit-mass normalization. For the part multiplied by <var>E</var>, move the Mellin segment of height 12000 to real part 8/25. The denominator ζ(2<var>s</var>) is controlled in that finite rectangle by the rigorous finite-height verification, used only to height 24000. The left edge and horizontal connectors cost below the original <var>Y</var><sup>3/4</sup> budget. <a href="https://arxiv.org/abs/2004.09765">Platt–Trudgian, Theorem 1</a>.</p>
+<h2 id="scale">2. The reciprocal square scale</h2>
+<p>In the remaining kernel expand 1/ζ(2<var>s</var>) on the original line into Σ μ(<var>j</var>)<var>j</var><sup>−2<var>s</var></sup>. The new Mellin argument in a real row is <var>T</var>/(<var>bj</var>²), with <var>T</var> = √(<var>Y</var>/(<var>uv</var>)). After expansion the kernel is the Mellin transform of the original completed lattice sum multiplied by 1 − <var>E</var>. The completed lattice kernel has arbitrary fixed power decay at zero, from the even Poisson formula. Its Mellin transform therefore permits left shifts without the reciprocal zeta denominator.</p>
+<p>For <var>T</var><sub>*</sub> = <var>Y</var><sup>3/20</sup>, discard <var>j</var> outside <span><var>Y</var><sup>−1/500</sup> ≤ <var>T</var><sub>*</sub>/(<var>bj</var>²) ≤ <var>Y</var><sup>1/10000</sup></span>. A left shift by 300 and a right shift by 13 pay the two respective tails. This step takes place in the physical window; the resulting <var>j</var> restriction is independent of <var>uv</var>. Reapplying the two outer mean-square bounds then preserves the Fourier cutoffs at <var>Y</var><sup>13/500</sup>. The remaining Mellin integral has 500 &lt; |Im <var>s</var>| ≤ log(2<var>Y</var>), because 1 − <var>E</var> is exponentially small on the central interval and the actual Gamma factor pays the high tail.</p>
+<h2 id="coefficients">3. The same-spacing coefficients</h2>
+<p>The phase depends on the spacing <var>g</var> = <var>bj</var>². When <var>p</var> divides the outer product <var>uv</var> and appears to exponent at least two in <var>g</var>, moving <var>p</var>² from <var>b</var> into <var>j</var> gives two opposite coefficients. The exact aggregate at each spacing equals the original coefficient μ(<var>r</var>)μ(<var>n</var>) with <var>g</var> = <var>rn</var>², <var>r</var> dividing <var>uv</var>, and <var>n</var> coprime to <var>uv</var>. Restoring the large multiplier tail and truncating the large divisor tail both fit the same original error budget.</p>
+<p>The remaining task is a joint signed estimate for these true labels in the retained physical and frequency bands. The independent 3/4 bound and both shared arithmetic inputs remain open.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/blob/main/lean/ReciprocalScaleBudget.lean">Finite Lean checks</a> · <a href="../v0.17/notes.html">Central Mellin band</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>
