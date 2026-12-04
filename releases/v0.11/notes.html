@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settling the rough six-prime layer</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.11</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#count">Counting within one product bin</a></li><li><a href="#matching">Allocating distinct partners</a></li><li><a href="#scope">Scope of the estimate</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>Settling the rough six-prime layer</h1>
+<p>Every rough squarefree product of six primes in the retained wide-ratio sector can now be included in the one-sided matching estimate, with the original signed weight at each fixed <var>Y</var>. Rough means that every prime factor exceeds <var>Y</var><sup>1/2500</sup>. The same matching also settles the three-, four-, and five-prime layers.</p>
+<h2 id="count">1. Counting within one product bin</h2>
+<p>Let (<var>x</var>, <var>x</var> + <var>H</var>] be one product bin, with <var>H</var> at least a constant times <var>x</var><sup>111/125</sup>. Fix all smaller primes except the penultimate prime <var>p</var>, and write <var>a</var> for the product of the fixed primes. The final prime lies in the interval starting at <var>x</var>/(<var>ap</var>) of length <var>H</var>/(<var>ap</var>). For <var>ap</var> ≤ <var>x</var><sup>0.74</sup>, the uniform short-interval prime number theorem applies.</p>
+<p>For larger <var>ap</var>, we have <var>p</var> ≥ <var>x</var><sup>0.148</sup>. With at most five smaller primes and the rectangle overhang included, <var>ap</var> ≤ <var>x</var><sup>245/288</sup>, so the relative short-window exponent in the last-prime scale stays strictly above 2/15. On a dyadic range <var>p</var> comparable to <var>P</var>, let <var>Z</var> be the scale of the last-prime starts. Distinct integer choices of <var>p</var> give starts separated by a constant times <var>Z</var>/<var>P</var>. Divide the range of <var>p</var> into pieces of relative width O(log<sup>−2</sup> <var>x</var>). In each piece two fixed window lengths give upper and lower comparisons even when the start moves by a small multiple of <var>Z</var>/<var>P</var>, since <var>PH</var>/<var>x</var> is at least a fixed power of <var>x</var>. Integer rounding costs at most another unit of length.</p>
+<p>If the prime count at one of the original starts fails, neighboring starts of total length comparable to <var>Z</var>/<var>P</var> must map by rounding into the exceptional integers for one of the two fixed lengths. Each exceptional integer has a preimage of length at most one, and the neighboring intervals have bounded overlap. Thus the number of penultimate primes at bad starts is O(<var>P</var> exp(−<var>c</var> (log <var>x</var>)<sup>1/4</sup>)) per piece. The trivial count on bad starts and the asymptotic on good starts give a total error <span>o(<var>H</var>/log <var>x</var>)</span> in each fixed product bin after summing over the smaller primes. This estimate uses the almost-all prime theorem inside the product bin and holds uniformly in the original scale. <a href="https://arxiv.org/html/2405.20552v2">Guth–Maynard, Corollaries 1.3 and 1.4</a>.</p>
+<p>For an integer with <var>h</var> smaller primes, let <var>t</var><sub>i</sub> be their logarithms divided by log <var>x</var> and <var>S</var> their sum. The capacity calculation uses the density 1/(1 − <var>S</var>) against the product of the smaller-prime harmonic measures d<var>t</var><sub>i</sub>/<var>t</var><sub>i</sub>, divided by <var>h</var>!. Each <var>t</var><sub>i</sub> exceeds <var>α</var>. The constraints <var>S</var> ≤ <var>h</var>/(<var>h</var> + 1) and <var>S</var> + max <var>t</var><sub>i</sub> ≤ 1 enforce the ordering of the final prime in the limit. Upper cells retain any cell meeting the relaxed constraints and lower cells use only those satisfying them throughout. The odd reserves keep the earlier product caps, for which the uniform prime theorem applies.</p>
+<h2 id="matching">2. Allocating distinct partners</h2>
+<p>The two earlier semiprime steps use at most one three- or five-prime partner per remaining semiprime. The earlier prime step already used one semiprime for each eligible prime. The number of semiprimes in the wider bin has leading coefficient log((1 − <var>α</var>)/<var>α</var>) in units of <var>H</var>/log <var>x</var>, where <var>α</var> = log(<var>Y</var><sup>1/2500</sup>)/log <var>x</var>. Deduct this coefficient minus one from the combined three- and five-prime counts. The earlier fine bins crossing either end of the wider bin contribute a lower-order error.</p>
+<p>Match triples to four-prime terms, unused four-prime terms to five-prime terms, and unused five-prime terms to six-prime terms. The fourth matching sends the remaining six-prime terms to unused terms with seven, nine, eleven, thirteen, or fifteen prime factors. Count every six-prime term used by the third matching as an actual debit against the fourth matching's demand. Partners used across the ends of any consecutive block of bins are charged to those ends. The four capacity estimates have a uniform minimum margin of 0.63 in units of bin width divided by log <var>x</var>.</p>
+<h2 id="scope">3. Scope of the estimate</h2>
+<p>Each pair preserves the genuine outer row and scale, and its direction is chosen using the derivative of the signed kernel. The positive error of these matchings and their end bins is O(<var>Y</var><sup>0.7498668</sup> log² <var>Y</var>). The earlier sieve has a separate o(<var>Y</var><sup>3/4</sup>) error. Unspent higher-factor terms and the other original sectors remain open. Both shared arithmetic inputs still appear in the baseline.</p>
+<p>The prime counting and the matching are written analytic arguments. The Python certificate checks the finite capacity tables exactly. Lean checks the combined debit, the residual demands, and rational exponent comparisons.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/tree/main/lean">Lean and capacity certificates</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>
