@@ -20,6 +20,8 @@ The baseline derives bounds for the original window and square cutoff from pinne
 | :--- | :--- |
 | [Research homepage](https://substratumlabs.ai/riemann-hypothesis-mobius-window/) | An overview of the Möbius-window approach and its three research stages. |
 | [Technical report](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.html) · [PDF](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.pdf) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
+| [Bounding the outer high frequencies](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.16/notes.html) | A power budget for the two Fourier tails with the genuine Möbius coefficients retained. |
+| [Proof constellation v0.16](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.16/) · [Versioned event record](releases/v0.16/history.jsonl) | Replay the physical endpoint, squarefree row, and outer frequency steps. |
 | [Completing the squarefree row](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.15/notes.html) | Exact sieve reversal, a finite multiplier range on the full wide-ratio sector, and a Mellin test of the frozen density model. |
 | [Proof constellation v0.15](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.15/) · [Versioned event record](releases/v0.15/history.jsonl) | Replay the completed squarefree row and the limit of freezing the outer densities. |
 | [Completing the screened lattice sum](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.14/notes.html) | The positive excess from completing the lattice and its cancellation by genuine smaller-prime terms. |

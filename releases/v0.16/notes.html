@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bounding the outer high frequencies</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.16</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#windows">The two outer windows</a></li><li><a href="#frequency">The high-frequency bound</a></li><li><a href="#remainder">The retained integral</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>Bounding the outer high frequencies</h1>
+<p>In the original wide-ratio sector, the contribution of outer frequencies above <var>Y</var><sup>13/500</sup> is O(<var>Y</var><sup>749/1000</sup> log³(2<var>Y</var>)). The two frequencies are those dual to the logarithm of the actual product and the logarithm of the actual ratio.</p>
+<h2 id="windows">1. The two outer windows</h2>
+<p>The complete squarefree-row formula uses the signed multiplier λ(<var>b</var>) with rad(<var>b</var>) dividing <var>uv</var>. Take <var>b</var> ≤ <var>Y</var><sup>51/1000</sup> and assign the primes of rad(<var>b</var>) to the two coprime outer integers. Smooth the product and ratio indicators over logarithmic strips of width <var>Y</var><sup>−13/500</sup>. For a fixed assignment, each original endpoint strip contains at most its width times the product of the two cofactor lengths, plus an integer rounding term per row. The resulting error is within the target budget.</p>
+<p>Keep the two cofactor Möbius weights. Expand their mutual coprimality by the finite divisor identity and pay the terms with common divisor greater than <var>Y</var><sup>3/100</sup> by counting multiples. Both remaining Dirichlet polynomial lengths are at least a constant times <var>Y</var><sup>266/1000</sup>.</p>
+<h2 id="frequency">2. The high-frequency bound</h2>
+<p>The squarefree Mellin integral can be taken on Re(<var>s</var>) = 1/2 + 1/log(2<var>Y</var>). The numerator pole at 1 is canceled by the zero moment of the original kernel. The reciprocal ζ(2<var>s</var>) is represented by its absolutely convergent Möbius series on this line. The Mellin kernel has absolute integral O(log(2<var>Y</var>)). The Gamma factor of the actual kernel also makes the height tail beyond log(2<var>Y</var>) smaller than the target error.</p>
+<p>Expand the smoothed outer windows by Fourier inversion. For a fixed smaller frequency and fixed imaginary part of <var>s</var>, varying the larger frequency varies the phases of the two genuine Dirichlet polynomials with slopes ±1. In a frequency interval of length <var>R</var>, the mean square of a polynomial with bounded coefficients supported on integers comparable to <var>N</var> is O(<var>RN</var> + <var>N</var>² log(2<var>N</var>)), uniformly in the center of the interval. This follows by expanding the square and bounding the off-diagonal terms by reciprocal integer differences. Very large frequencies are already negligible by smooth Fourier decay. In the remaining high-frequency range, Cauchy–Schwarz and the Fourier window give a factor 1/<var>R</var>. Summing over the two outer frequencies and then over the genuine multiplier and common divisor gives the claimed bound.</p>
+<h2 id="remainder">3. The retained integral</h2>
+<p>The original band is reduced at its original error scale to the two-frequency box where each outer frequency is at most <var>Y</var><sup>13/500</sup>. This box expands with <var>Y</var>. Its integrand retains the two signed Möbius polynomials, the original squarefree kernel, and the coprimality and multiplier weights. A fixed power saving for this integral remains open, as do the two shared arithmetic inputs in the baseline.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/blob/main/lean/OuterFrequencyBudget.lean">Finite Lean checks</a> · <a href="../v0.15/notes.html">Complete squarefree row</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>
