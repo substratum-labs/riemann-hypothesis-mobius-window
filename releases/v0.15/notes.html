@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Completing the squarefree row</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.15</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#sieve">Reversing the finite sieve</a></li><li><a href="#multipliers">Truncating the multipliers</a></li><li><a href="#model">Testing the frozen outer average</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>Completing the squarefree row</h1>
+<p>The wide-ratio sector reduces to an average of a single smooth squarefree kernel at genuine integer dilations. The reduction keeps the original outer Möbius signs and pays the physical endpoints and the large multiplier tail within the <var>Y</var><sup>3/4</sup> budget.</p>
+<h2 id="sieve">1. Reversing the finite sieve</h2>
+<p>Use <var>m</var> = <var>uv</var>, <var>T</var> = √(<var>Y</var>/<var>m</var>) and <var>F</var>(<var>h</var>) = Σ<sub><var>k</var>≥1</sub> Φ(<var>kh</var>). For the screened rough outer population, pay the lower divisor endpoint using the bounded lattice kernel, the upper endpoint and upper smooth cutoff using the large-argument kernel bound, and the lower smooth cutoff using even-grid Poisson summation. After these expenses the divisor <var>d</var> is unrestricted apart from coprimality with <var>mQ</var>, where <var>Q</var> is the small-prime sieve product.</p>
+<p>Each squarefree integer <var>n</var> coprime to <var>m</var> then has a unique sieve decomposition <var>n</var> = <var>dj</var> with <var>j</var> dividing <var>Q</var> and <var>d</var> coprime to <var>mQ</var>. The sign of its summand is μ(<var>d</var>)μ(<var>j</var>) = μ(<var>n</var>). This cancels the finite sieve exactly. The tail in the coprime divisor <var>r</var> costs O(<var>Y</var><sup>3/4</sup> log<sup>−2</sup>(2<var>Y</var>)); summing all <var>r</var> reconstructs the squared Möbius coefficient on integers coprime to <var>m</var>.</p>
+<h2 id="multipliers">2. Truncating the multipliers</h2>
+<p>Write <var>G</var>(<var>t</var>) = Σ<sub><var>g</var>≥1</sub> μ(<var>g</var>)²Φ(<var>g</var>/<var>t</var>). Removing the local squarefree factor at every prime dividing <var>m</var> gives the coprime row as Σ<sub>rad(<var>b</var>)∣<var>m</var></sub> λ(<var>b</var>)<var>G</var>(<var>T</var>/<var>b</var>), where λ is Liouville’s function. The even-grid estimates give |<var>G</var>(<var>t</var>)| = O(√<var>t</var>). Assigning each prime of rad(<var>b</var>) to one of the two actual outer factors bounds the number of rows for each <var>b</var> by O(<var>M</var>τ(rad(<var>b</var>))/rad(<var>b</var>)).</p>
+<p>On the rough outer population, an Euler product with exponent 1/log(2<var>Y</var>) pays all multipliers <var>b</var> &gt; <var>Y</var><sup>1/20</sup>, since each prime in the product exceeds <var>Y</var><sup>1/50000</sup>. The same representation holds for the whole wide-ratio sector by completing the original physical <var>g</var>-row directly. There, a small fixed positive exponent in the Euler product gives a cap <var>b</var> ≤ <var>Y</var><sup>1/20+ε</sup> for every fixed ε &gt; 0.</p>
+<h2 id="model">3. Testing the frozen outer average</h2>
+<p>Freezing the two outer densities and taking the unmarked term <var>b</var> = 1 produces the model ∫<sub>1/2</sub><sup>1</sup><var>G</var>(<var>X</var>/√<var>t</var>) d<var>t</var>, with <var>X</var> = <var>Y</var><sup>3/20</sup>. The product and ratio change of variables gives this integral exactly in the model, up to its constant ratio width. Its Mellin transform contains ζ(<var>s</var>)Φ̂(<var>s</var>)/ζ(2<var>s</var>) multiplied by ∫<sub>1/2</sub><sup>1</sup><var>t</var><sup>−<var>s</var>/2</sup> d<var>t</var>. The averaging factor has no zeros in 1/3 &lt; Re <var>s</var> ≤ 1/2. A uniform one-sided <var>X</var><sup>1/3</sup> bound on the model would therefore require any poles from ζ(2<var>s</var>) in this strip to be canceled by the kernel factors.</p>
+<p>This test applies to the continuous model. The remaining arithmetic estimate has both outer Möbius signs and the genuine finite multiplier sum. The independent bound and both shared arithmetic inputs remain open.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/blob/main/lean/CompleteSquarefreeRow.lean">Finite Lean checks</a> · <a href="../v0.14/notes.html">Completed lattice estimate</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>

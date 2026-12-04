@@ -25,6 +25,7 @@ The examples use Lean 4.37.0-rc1 and mathlib commit `31ce06eaadf4a200c0e1407c5f1
 | [RoughRowObstruction.lean](RoughRowObstruction.lean) | The real moment sign, exponent gap, and lower bound on the signed residual. |
 | [JointRoughRows.lean](JointRoughRows.lean) | Divisor-mark signs, the signed upper-bound implication, and the scale calculation. |
 | [FullGridCompensation.lean](FullGridCompensation.lean) | Finite sieve reindexing, prime-power Möbius coefficients, and the signed compensation identity. |
+| [CompleteSquarefreeRow.lean](CompleteSquarefreeRow.lean) | Local sieve coefficients and rational endpoint and scale calculations. |
 
 Run these commands from a directory where you can create a mathlib checkout. Replace the example path with the absolute path to this repository.
 
@@ -54,6 +55,7 @@ python3 /path/to/riemann-hypothesis-mobius-window/lean/rough_six_prime_capacity.
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/RoughRowObstruction.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/JointRoughRows.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/FullGridCompensation.lean
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/CompleteSquarefreeRow.lean
 ```
 
 The written [research update](../releases/v0.3/notes.html) gives the analytic tail estimate, the fixed-band obstruction, and the local arithmetic argument. The independent one-sided estimate remains open.
@@ -79,3 +81,5 @@ The [rough-row obstruction update](../releases/v0.12/notes.html) gives the analy
 The [joint rough-row update](../releases/v0.13/notes.html) gives the three prime-measure replacements and the original-scale signed upper bound.
 
 The [completed lattice update](../releases/v0.14/notes.html) gives the screened moment, the physical endpoint estimates, and the genuine smaller-prime complement.
+
+The [complete squarefree row update](../releases/v0.15/notes.html) gives the arithmetic rearrangements, multiplier tails, and Mellin model test.
