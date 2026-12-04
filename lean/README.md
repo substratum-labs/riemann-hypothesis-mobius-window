@@ -12,6 +12,9 @@ The examples use Lean 4.37.0-rc1 and mathlib commit `31ce06eaadf4a200c0e1407c5f1
 | [RoughSemiprimes.lean](RoughSemiprimes.lean) | The balanced demand constant and the rational capacity margin. |
 | [SmallPrimeFilter.lean](SmallPrimeFilter.lean) | The exact product identity and the cutoff error exponents. |
 | [FixedSmallPart.lean](FixedSmallPart.lean) | The fixed-part sign identity and rational short-interval margins. |
+| [BracketingWeights.lean](BracketingWeights.lean) | Conditional affine cancellation and the quadratic bound. |
+| [RoughTripleLayer.lean](RoughTripleLayer.lean) | The two-neighbor injection and the endpoint and global exponent comparisons. |
+| [rough_triple_capacity.py](rough_triple_capacity.py) | Exact rational demand and reserve certificates, including a 0.31-unit uniform final margin. |
 
 Run these commands from a directory where you can create a mathlib checkout. Replace the example path with the absolute path to this repository.
 
@@ -28,6 +31,9 @@ lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/le
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/RoughSemiprimes.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/SmallPrimeFilter.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/FixedSmallPart.lean
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/BracketingWeights.lean
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/RoughTripleLayer.lean
+python3 /path/to/riemann-hypothesis-mobius-window/lean/rough_triple_capacity.py
 ```
 
 The written [research update](../releases/v0.3/notes.html) gives the analytic tail estimate, the fixed-band obstruction, and the local arithmetic argument. The independent one-sided estimate remains open.
@@ -39,3 +45,5 @@ The [nearby-product update](../releases/v0.5/notes.html) gives the written prime
 The [rough semiprime update](../releases/v0.6/notes.html) gives the written sieve count, the partner capacities, and their weighted sum.
 
 The [completed semiprime-layer update](../releases/v0.7/notes.html) gives the written filter and the fixed-small-part pairing.
+
+The [rough triple update](../releases/v0.8/notes.html) gives the written sieve, full-grid estimate, and original-window summation.

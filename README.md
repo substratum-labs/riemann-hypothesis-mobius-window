@@ -20,6 +20,8 @@ The baseline derives bounds for the original window and square cutoff from pinne
 | :--- | :--- |
 | [Research homepage](https://substratumlabs.ai/riemann-hypothesis-mobius-window/) | An overview of the Möbius-window approach and its three research stages. |
 | [Technical report](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.html) · [PDF](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.pdf) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
+| [Settling the rough triple layer](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.8/notes.html) | The raised spacing cutoff and the estimate for all rough three-prime terms in the retained wide-ratio sector. |
+| [Proof constellation v0.8](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.8/) · [Versioned event record](releases/v0.8/history.jsonl) | Replay the even-grid, two-sided pairing, and full rough-triple estimates. |
 | [Completing the semiprime layer](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.7/notes.html) | The exact small-prime filter and the fixed-part pairing that settles the remaining semiprimes in the retained sector. |
 | [Proof constellation v0.7](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.7/) · [Versioned event record](releases/v0.7/history.jsonl) | Replay the filter and fixed-part estimate with their dependencies. |
 | [Settling the rough semiprime layer](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.6/notes.html) | The sieve bound and two partner pools settle the rough semiprime layer in the retained sector. |

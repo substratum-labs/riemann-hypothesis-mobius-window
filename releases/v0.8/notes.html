@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settling the rough triple layer</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.8</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#grid">Complete grid rows</a></li><li><a href="#demand">Count the triple terms</a></li><li><a href="#partners">Use both neighboring bins</a></li><li><a href="#scope">Remaining estimates</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>Settling the rough triple layer</h1>
+<p>Every rough squarefree three-prime <var>d</var> term in the retained wide-ratio sector can be settled at the original scale <var>Y</var>. Here rough means all prime factors exceed <var>Y</var><sup>1/2500</sup>. In this sector <var>m</var> = <var>uv</var> is comparable to <var>Y</var><sup>7/10</sup>, the ratio <var>v/u</var> lies between <var>Y</var><sup>3/500</sup> and twice that value, and the original kernel is evaluated at <var>d</var>²<var>rk/T</var> with <var>T</var> = √(<var>Y/m</var>). The proof uses the signs of the actual Möbius coefficients.</p>
+<h2 id="grid">1. Complete grid rows</h2>
+<p>Euler–Maclaurin gives an expansion in odd powers for the auxiliary kernel <var>q(v)</var> near zero. The constant and integral terms vanish. Applying the formula also to its logarithmic derivatives gives compatible derivative expansions. Thus the even extension of Φ(<var>z</var>) = <var>q</var>(<var>z</var>²) is smooth, with every derivative integrable. Both Φ(0) and its integral vanish. Poisson summation gives O<sub><var>N</var></sub>(<var>h</var><sup><var>N</var></sup>) for the full signed grid sum ∑<sub><var>k</var> ≥ 1</sub> Φ(<var>hk</var>) for every fixed positive integer <var>N</var>.</p>
+<p>The signed grid estimate raises the lower spacing to <var>K</var><sub>*</sub> = <var>Y</var><sup>1499/10000</sup>. After the exact small-prime filter, inclusion–exclusion reduces each screened row to full grids with spacings multiplied by <var>Y</var><sup><var>o</var>(1)</sup>. This pays for a smooth lower transition on [<var>K</var><sub>*</sub>, 2<var>K</var><sub>*</sub>]. Direct power bounds pay for completing the physical product window and smoothing the upper transition. These changes cost <var>o</var>(<var>Y</var><sup>3/4</sup>). Prime and semiprime bookings are rebuilt on this representation. An older exact-product booking can cross the new lower spacing, so that booking is omitted and its uncovered terms stay in the remainder.</p>
+<h2 id="demand">2. Count the triple terms</h2>
+<p>Let a full bin start at <var>x</var> with width ⌊<var>x</var><sup>83/100</sup>⌋. Write <var>d</var> = <var>p</var><sub>1</sub><var>p</var><sub>2</sub><var>q</var> in increasing prime order. If <var>p</var><sub>1</sub> ≤ <var>x</var><sup>9/80</sup>, then <var>p</var><sub>1</sub><var>p</var><sub>2</sub> ≤ √(<var>p</var><sub>1</sub><var>d</var>) &lt; <var>x</var><sup>14/25</sup>. Count these products by fixing the small pair and counting the last prime. Deduct the actual triples already used by the semiprime payment and a disjoint class with both smaller primes between <var>x</var><sup>9/80</sup> and <var>x</var><sup>7/25</sup>. For the balanced class with <var>p</var><sub>1</sub> &gt; <var>x</var><sup>9/80</sup>, subtract the primes and the semiprimes whose smaller prime is at most <var>x</var><sup>49/100</sup> from the upper sieve count. <a href="https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/weighted-sieves-with-switching/986429394BA969687D48224E177E2F1C">Linear sieve input</a>.</p>
+<p>Opposite signs come from products of four, six, eight, or ten distinct primes. Require each smaller prime to be at most <var>x</var><sup>39/100</sup> and their product at most <var>x</var><sup>3/5</sup>. The last prime is at least <var>x</var><sup>2/5</sup>, which makes the sorted factorization unique. The exponent margin for counting the last prime is 1/300. A rational grid certificate gives a reserve exceeding twice the demand by at least 0.31 in units of the bin width divided by log <var>x</var>, uniformly across all retained scales before the uniform asymptotic errors. <a href="https://annals.math.princeton.edu/2026/203-2/p06">Guth–Maynard short-interval prime estimate</a>.</p>
+<h2 id="partners">3. Use both neighboring bins</h2>
+<p>Assign each source <var>d</var> a distinct opposite-sign partner in each adjacent bin, keeping the outer indices and <var>k</var> fixed. Each donor bin receives at most two sets of requests. Neighboring lengths and normalized counts agree up to uniform vanishing relative errors, so the strict capacity margin gives a single injection. For the partners <var>d</var><sub>−</sub> &lt; <var>d</var> &lt; <var>d</var><sub>+</sub>, use the convex weight η = (<var>d</var><sub>+</sub>−<var>d</var>)/(<var>d</var><sub>+</sub>−<var>d</var><sub>−</sub>) on the left and 1−η on the right. The weighted displacement vanishes. Each donor is used at most once, and its unspent fraction stays in the original signed remainder.</p>
+<p>Taylor's formula gives a quadratic kernel error. Summing over <var>k</var> first and using the actual divisor-row count O(<var>M</var> τ(<var>r</var>)/<var>r</var>), where <var>M</var> = <var>Y</var><sup>7/10</sup>, gives a total error O(<var>Y</var><sup>749567/1000000</sup> log² <var>Y</var>). The first and last source bins are paid separately from the original divisor and decay estimates. Every step uses the same real <var>Y</var>.</p>
+<h2 id="scope">4. Remaining estimates</h2>
+<p>The result settles this rough triple layer. Unspent donor weights, higher-factor terms, other sectors, and the full independent 3/4 bound remain open. The baseline still uses both shared arithmetic inputs. Lean verifies the conditional Taylor comparison, the finite injection, and the rational exponent and margin checks. The grid certificate computes the integral bounds using exact fractions. The sieve, short-prime counts and analytic summation are written arguments.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/tree/main/lean">Lean and capacity certificates</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>
