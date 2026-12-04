@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Settling the rough semiprime layer</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.6</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#bookings">Earlier partners</a></li><li><a href="#sieve">The sieve upper bound</a></li><li><a href="#capacity">Unused partner capacity</a></li><li><a href="#remainder">Original weights</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>Settling the rough semiprime layer</h1>
+<p>Every remaining rough semiprime <var>d</var> term in the retained wide-ratio sector now has an opposite-sign partner in a short bin, apart from boundary pieces that fit the error budget. Here rough means that every prime factor exceeds <var>Y</var><sup>1/2500</sup>. This follows the <a href="../v0.5/notes.html">settlement of the prime layer</a> and keeps its selected partners out of the new matches. The full independent bound remains open.</p>
+<h2 id="bookings">1. Count the earlier partners in each new bin</h2>
+<p>Fix the other genuine arithmetic slots and a dyadic range <var>D</var> &lt; <var>d</var> ≤ 2<var>D</var>. Use complete bins of length <var>H</var> = ⌊<var>D</var><sup>81/125</sup>⌋ inside the actual retained intervals. A new bin contains all but O(<var>D</var><sup>16/25</sup>) of its length in complete old bins, so it contains at least (1−<var>o</var>(1))<var>H</var>/log <var>D</var> previously booked semiprimes. This lower bound pays the earlier bookings even when an old bin intersects the new boundary.</p>
+<p>Write <var>b</var> = 3/16 and α = log(<var>Y</var><sup>1/2500</sup>)/log <var>D</var> ≤ 17/2000. The normalized number of eligible semiprimes with smaller prime at most <var>D</var><sup>b</sup> is <var>C</var><sub>2</sub> = log(<var>b</var>(1−α)/(α(1−<var>b</var>))). The count follows by fixing the smaller prime and using the unconditional prime asymptotic in the resulting short interval. After subtracting the old bookings, the remaining demand in this group is at most <var>C</var><sub>2</sub>−1+<var>o</var>(1). Nearby triple products absorb that demand. Their two smaller factors both lie below <var>D</var><sup>3/32</sup>, and their supply per <var>H</var>/log <var>D</var> is at least ½ log²((3/32)/α)−<var>o</var>(1). This exceeds the demand because, with <var>x</var> = log((3/32)/α) &gt; 2, one has <var>C</var><sub>2</sub> ≤ <var>x</var> + log(32/13) and log(32/13) &lt; 1. <a href="https://annals.math.princeton.edu/2026/203-2/p06">Guth–Maynard, short-interval prime counting</a>.</p>
+<h2 id="sieve">2. Upper-bound the balanced demand</h2>
+<p>For pairs whose smaller prime exceeds <var>D</var><sup>b</sup>, sieve the entire integer bin at <var>z</var> = <var>D</var><sup>b</sup> with level <var>D</var><sup>16/25</sup>. The count of multiples of each divisor has error O(1), which is summable below the bin length at this level. The dimension-one upper sieve, with <var>s</var> = 256/75, gives at most (<var>U</var>+<var>o</var>(1))<var>H</var>/log <var>D</var>, where <var>U</var> = (25/8)(1+(<var>s</var>−3)²/4) = 23461/7200. All ordinary primes in the bin meet this roughness condition. Subtracting them leaves an upper bound of <var>U</var>−1+<var>o</var>(1) for the normalized balanced-semiprime demand. <a href="https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/weighted-sieves-with-switching/986429394BA969687D48224E177E2F1C">Linear sieve functions and upper bound</a>.</p>
+<h2 id="capacity">3. Use unbooked products of three and five primes</h2>
+<p>For triple products, take the two smaller prime exponents <var>x,y</var> ≥ α with <var>x+y</var> ≤ <var>b</var>. The normalized count tends to <var>A</var><sub>2</sub> = ½∫∫ d<var>x</var> d<var>y</var>/(<var>xy</var>(1−<var>x</var>−<var>y</var>)) on that triangle. It includes the previous triple pool. For five-prime products, take four distinct smaller factors in (<var>Y</var><sup>1/2500</sup>, <var>D</var><sup>b/4</sup>], giving capacity at least <var>A</var><sub>4</sub> = log⁴(<var>b</var>/(4α))/24. In both pools the smaller factors have product at most <var>D</var><sup>b</sup>. This leaves a fixed positive margin for the largest-prime short-interval count. The two pools are disjoint by factor count.</p>
+<p>Writing ℓ = log(<var>b</var>/α), the elementary integral bounds give <var>A</var><sub>2</sub> ≥ ℓ²/2−5/6+733/2000 and <var>A</var><sub>4</sub> &gt; 625/1944. Also <var>C</var><sub>2</sub> ≤ ℓ+3/13 and ℓ &gt; 37/12. Subtracting both the booked triples and the balanced demand yields a normalized margin of at least 224707/6318000. Each complete bin therefore has enough distinct unused partners with Möbius sign −1.</p>
+<h2 id="remainder">4. Return to the original weights</h2>
+<p>Each pair keeps the other slots and the real scale <var>Y</var> fixed. The derivative estimate for the original kernel and the incomplete boundary bins together cost O(<var>Y</var><sup>11718/15625</sup> log³ <var>Y</var>) = <var>o</var>(<var>Y</var><sup>3/4</sup>) over the retained sector. Semiprimes with a factor at or below the roughness threshold, unused higher-factor terms, and other sectors still require estimates. The baseline arithmetic dependence remains.</p>
+<p>Lean checks the cutoff exponents, sieve constant, and rational capacity margin. The prime counts and matching are written arguments. <a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/tree/main/lean">Lean sources</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>
