@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exact product pairing and the surviving prime terms</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.4</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#setup">The retained arithmetic sum</a></li><li><a href="#pairing">Exact cancellation</a></li><li><a href="#prime-terms">The surviving prime terms</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>Exact product pairing and the surviving prime terms</h1>
+<p>Small prime factors can be moved between slots in part of the Möbius-window remainder. The resulting disjoint pairs have opposite signs and exactly the same original weight. A prime layer in the same remainder has no opposite-sign term at its actual product. The independent exponent 3/4 bound for the full window remains open.</p>
+
+<h2 id="setup">1. The retained arithmetic sum</h2>
+<p>Use the same double-slot kernel <var>q</var> derived in the <a href="../v0.3/notes.html#same-bin">previous update</a>. Write the two integers as <var>gu</var> and <var>gv</var> with coprime <var>u</var> and <var>v</var>. Set <var>m</var> = <var>uv</var>, <var>T</var> = √(<var>Y</var>/<var>m</var>), and Φ(<var>z</var>) = <var>q</var>(<var>z</var>²). In the sector studied here, <var>m</var> lies between ½<var>Y</var><sup>7/10</sup> and <var>Y</var><sup>7/10</sup>, and <var>v</var>/<var>u</var> lies between <var>Y</var><sup>3/500</sup> and twice that value.</p>
+<p>Expanding the squarefree and coprimality conditions on <var>g</var> gives <var>g</var> = <var>d</var>²<var>rk</var>, with <var>r</var> dividing <var>m</var> and <var>d</var> coprime to <var>m</var>. The actual signed term is μ(<var>u</var>)μ(<var>v</var>)μ(<var>d</var>)μ(<var>r</var>)Φ(<var>g</var>/<var>T</var>). The zero moment of Φ pays the dense grid, and decay pays the sparse grid and the physical product tails. Together with the square-divisor cutoff estimates, this leaves a finite sum with the following bounds, at the same real <var>Y</var>:</p>
+<ul>
+<li><var>Y</var><sup>1/20</sup>/log<sup>4</sup>(2<var>Y</var>) &lt; <var>d</var> ≤ <var>Y</var><sup>19/250</sup>, and <var>r</var> ≤ <var>Y</var><sup>1/20</sup>log<sup>6</sup>(2<var>Y</var>).</li>
+<li>The spacing <var>W</var> = <var>d</var>²<var>r</var> is between <var>Y</var><sup>3/20−1/500</sup> and <var>Y</var><sup>3/20+1/500</sup>.</li>
+<li>The physical argument <var>g</var>/<var>T</var> lies between <var>Y</var><sup>−1/1000</sup> and <var>Y</var><sup>1/480</sup>.</li>
+</ul>
+<p>The discarded signed contributions fit an O(<var>Y</var><sup>3/4</sup>) error in this sector.</p>
+
+<h2 id="pairing">2. Exact cancellation of small factors</h2>
+<p>Select terms where <var>k</var> is squarefree and coprime to <var>m</var>, <var>k</var> ≤ <var>Y</var><sup>1/10000</sup>, and <var>r</var> ≤ <var>Y</var><sup>1/25</sup>. If <var>d</var> or <var>r</var> has a prime divisor <var>p</var> ≤ <var>Y</var><sup>1/2500</sup>, choose the least such prime. A nonzero term has squarefree <var>d</var> and <var>r</var>. For <var>p</var> dividing <var>d</var>, replace (<var>d</var>, <var>r</var>, <var>k</var>) by (<var>d</var>/<var>p</var>, <var>r</var>, <var>p</var>²<var>k</var>). For <var>p</var> dividing <var>r</var>, use (<var>d</var>, <var>r</var>/<var>p</var>, <var>pk</var>). Each move preserves <var>g</var> and reverses the sign.</p>
+<p>The new spacing decreases by at most <var>Y</var><sup>2/2500</sup>. The original lower bound on <var>g</var>/<var>T</var> and the source bound on <var>k</var> give a new spacing at least <var>Y</var><sup>1481/10000</sup>, above the retained lower cutoff. Since the new <var>r</var> is at most <var>Y</var><sup>1/25</sup>, the new <var>d</var> also clears its lower cutoff. The first type of partner has exactly one squared prime in the new <var>k</var>, and the second type has squarefree <var>k</var> with gcd(<var>k</var>, <var>m</var>) equal to the moved prime. These signatures recover the source uniquely and separate both types of partner from the source set. The cancellations therefore use no term twice.</p>
+
+<h2 id="prime-terms">3. Why the prime terms require another estimate</h2>
+<p>Consider <var>r</var> = <var>k</var> = 1 and prime <var>d</var> comparable to √<var>T</var>. Take a fixed proportional interval where |Φ(<var>d</var>²/<var>T</var>)| is bounded below. If <var>n</var> is the actual product, then <var>n</var> = <var>g</var>²<var>m</var>. Every nonzero term has squarefree <var>m</var>, so a fixed <var>n</var> fixes <var>m</var> and <var>g</var>. For the prime terms <var>g</var> = <var>d</var>² and gcd(<var>d</var>, <var>m</var>) = 1. Thus <var>r</var> must equal 1, and the only alternative square-divisor slot would be 1, below the retained cutoff. All splits of <var>m</var> into coprime <var>u</var> and <var>v</var> have sign μ(<var>m</var>) in that pair of slots. Every retained term at this particular product therefore has the same sign.</p>
+<p>Using squarefree density in fixed proportional boxes for <var>u</var> and <var>v</var> and the ordinary prime number theorem for <var>d</var> gives unsigned mass at least a constant times <var>Y</var><sup>31/40−ε</sup> for each fixed ε &gt; 0. For ε &lt; 1/40 this exceeds the error budget. The obstruction is specific to pairing inside the retained sum at exactly the same product. In the complete expansion the slot <var>d</var> = 1 does contain an opposite term. Reopening it requires a new estimate for the previously paid short-divisor sum after those terms are deducted.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/blob/main/lean/ExactProductPairs.lean">Lean checks the integer-product identities and cutoff arithmetic</a>. The support, uniqueness of the matches, and prime-layer estimate are written arguments. Cancellation across actual products remains to be proved.</p>
+</main>
+</div>
+</body>
+</html>

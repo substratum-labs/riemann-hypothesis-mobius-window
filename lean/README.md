@@ -6,6 +6,7 @@ The examples use Lean 4.37.0-rc1 and mathlib commit `31ce06eaadf4a200c0e1407c5f1
 | --- | --- |
 | [OriginalWindowMellin.lean](OriginalWindowMellin.lean) | The original window's transform and its nonvanishing factor for Re(s) > 0, the actual Möbius transform for Re(s) > 1, and inversion on Re(s) = 2 for every positive scale. |
 | [LocalSquare.lean](LocalSquare.lean) | The finite negative-square inequality for the same-bin estimate and the three rational exponents in its error budget. |
+| [ExactProductPairs.lean](ExactProductPairs.lean) | Exact integer product identities, rational cutoff comparisons, and finite cancellation. |
 
 Run these commands from a directory where you can create a mathlib checkout. Replace the example path with the absolute path to this repository.
 
@@ -16,6 +17,9 @@ git checkout 31ce06eaadf4a200c0e1407c5f10953cf606b8f8
 lake exe cache get
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/OriginalWindowMellin.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/LocalSquare.lean
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/ExactProductPairs.lean
 ```
 
 The written [research update](../releases/v0.3/notes.html) gives the analytic tail estimate, the fixed-band obstruction, and the local arithmetic argument. The independent one-sided estimate remains open.
+
+The [product-pairing update](../releases/v0.4/notes.html) gives the written support, injectivity, and prime-fiber arguments.

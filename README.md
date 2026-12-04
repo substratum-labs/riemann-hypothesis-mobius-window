@@ -20,8 +20,10 @@ The baseline derives bounds for the original window and square cutoff from pinne
 | :--- | :--- |
 | [Research homepage](https://substratumlabs.ai/riemann-hypothesis-mobius-window/) | An overview of the Möbius-window approach and its three research stages. |
 | [Technical report](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.html) · [PDF](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.pdf) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
+| [Exact product pairing and the surviving prime terms](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.4/notes.html) | Disjoint exact cancellations and a prime-layer obstruction within the retained signed sum. |
+| [Proof constellation v0.4](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.4/) · [Versioned event record](releases/v0.4/history.jsonl) | Replay three new nodes on the grid reduction, exact pairing, and prime terms. |
 | [December 2026 research update](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.3/notes.html) | Mellin inversion, the fixed-band obstruction, and a same-bin arithmetic estimate. |
-| [Lean sources and verification instructions](lean/README.md) | The standalone original-window inversion and the finite check for the same-bin estimate. |
+| [Lean sources and verification instructions](lean/README.md) | The standalone original-window inversion and the finite checks for the same-bin estimate and exact product pairing. |
 | [Proof constellation v0.3](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.3/) · [Versioned event record](releases/v0.3/history.jsonl) | Replay the expanded proof history and inspect what remains open. |
 | [Proof constellation v0.2](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.2/) · [Versioned event record](releases/v0.2/history.jsonl) | A fixed snapshot of the proof dependencies, partial estimates, and obstacles recorded along the way. |
 
