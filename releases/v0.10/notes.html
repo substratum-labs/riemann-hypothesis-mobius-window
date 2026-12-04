@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settling the rough five-prime layer</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.10</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#stationary">Where the error occurs</a></li><li><a href="#width">A wider mesh</a></li><li><a href="#counts">Counting the middle-scale terms</a></li><li><a href="#scope">Remaining estimates</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>Settling the rough five-prime layer</h1>
+<p>Every rough squarefree five-prime term in the retained wide-ratio sector can now be settled, including the more balanced products in the middle range. Rough means that every prime factor exceeds <var>Y</var><sup>1/2500</sup>. The triple and quartet payments remain valid with fresh bookings in the same decomposition at the original scale <var>Y</var>.</p>
+<h2 id="stationary">1. Where the error occurs</h2>
+<p>For each fixed outer row and pairing step, include the source's sign in a weight <var>g</var>. Choose a donor on the side indicated by <var>g</var>′ at the source. If the segment between source and donor contains no zero of <var>g</var>′, the directed move is along a monotone interval and gives a nonpositive difference at the original weight.</p>
+<p>Only enlarged source bins containing a zero of <var>g</var>′ need a Taylor estimate. Choose one zero in each of those finitely many bins. Between successive distinct chosen zeros, Rolle's theorem supplies a zero of <var>g</var>″. Integrating |<var>g</var>‴| over disjoint intervening intervals bounds the sum of |<var>g</var>″| at the chosen points by its supremum plus its total variation. The enlarged bins have bounded overlap, which controls both repeated selections and the passage to each bin's supremum. The argument needs no bound on the number of zeros of the derivative.</p>
+<h2 id="width">2. A wider mesh</h2>
+<p>A dyadic row with <var>d</var> comparable to <var>D</var> now pays O(<var>H</var>³<var>D</var><sup>−2</sup><var>E</var>) for the positive error, where <var>H</var> is the bin width and <var>E</var> is the existing two-sided kernel envelope. The three powers of <var>H</var> come from the number of terms per bin and the square of the displacement. The sum over bins uses the curvature bound in the preceding paragraph.</p>
+<p>This permits a baseline width <var>x</var><sup>443/500</sup> in the middle scales. The two adaptive branches at the ends keep their earlier divisor-row and kernel-tail budgets. With the same physical edge estimates, the four rebooked matchings together cost O(<var>Y</var><sup>0.7497</sup> log² <var>Y</var>) in the one-sided bound.</p>
+<h2 id="counts">3. Counting the middle-scale terms</h2>
+<p>In the revised middle bins, the short-interval prime asymptotic applies when the product of the smaller primes is at most <var>x</var><sup>73/100</sup>. Larger smaller-factor products are counted from above by Brun–Titchmarsh, with the condition that the final prime must be largest. The six-, eight-, ten-, and twelve-prime donors are counted from below in the short-interval asymptotic range. <a href="https://annals.math.princeton.edu/2026/203-2/p06">Guth–Maynard</a> · <a href="https://personal.science.psu.edu/rcv4/personal/Publications/large_sieve.pdf#page=3">Montgomery–Vaughan, equation (1.12)</a>.</p>
+<p>First pay the prescribed marked five-prime terms against unspent quartets; then complete the quartet payment and deduct only the marks actually used from the final quintic demand. The three revised middle rows have rounded capacity margins 6.51, 4.85, and 3.85 in units of bin width divided by log <var>x</var>. The other rows retain their full-layer estimates. The final matching uses distinct donors from the real integer slots.</p>
+<h2 id="scope">4. Remaining estimates</h2>
+<p>The rough triple, quartet, and quintic layers are settled in this sector. Unspent donors, higher-factor types, and other parts of the original window remain. The independent 3/4 bound remains open and the baseline still uses both shared arithmetic inputs. Lean checks the Rolle and monotone-pair implications and rational budget comparisons. The finite-cell capacity calculation uses exact fractions, and the analytic summation and matching are written arguments.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/tree/main/lean">Lean and capacity certificates</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>

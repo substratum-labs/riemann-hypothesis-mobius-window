@@ -17,6 +17,9 @@ The examples use Lean 4.37.0-rc1 and mathlib commit `31ce06eaadf4a200c0e1407c5f1
 | [rough_triple_capacity.py](rough_triple_capacity.py) | Exact rational demand and reserve certificates, including a 0.31-unit uniform final margin. |
 | [DirectedPartners.lean](DirectedPartners.lean) | One-sided Taylor comparison, exact fractional debit, and conditional Hall injection. |
 | [RoughFourPrimeLayer.lean](RoughFourPrimeLayer.lean) | The two-component end budgets, actual donor debit, and rational exponent and capacity checks. |
+| [MarkedQuinticDebits.lean](MarkedQuinticDebits.lean) | Conditional actual-debit and boundary inequalities. |
+| [AdaptiveQuinticMesh.lean](AdaptiveQuinticMesh.lean) | Exponent bounds for the two spacing tails and the variable mesh. |
+| [RoughQuinticLayer.lean](RoughQuinticLayer.lean) | Rolle's theorem for derivative zeros, monotone pairing, and the middle-scale margin and cost comparisons. |
 
 Run these commands from a directory where you can create a mathlib checkout. Replace the example path with the absolute path to this repository.
 
@@ -37,6 +40,9 @@ lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/le
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/RoughTripleLayer.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/DirectedPartners.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/RoughFourPrimeLayer.lean
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/MarkedQuinticDebits.lean
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/AdaptiveQuinticMesh.lean
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/RoughQuinticLayer.lean
 python3 /path/to/riemann-hypothesis-mobius-window/lean/rough_triple_capacity.py
 ```
 
@@ -53,3 +59,5 @@ The [completed semiprime-layer update](../releases/v0.7/notes.html) gives the wr
 The [rough triple update](../releases/v0.8/notes.html) gives the written sieve, full-grid estimate, and original-window summation.
 
 The [rough four-prime update](../releases/v0.9/notes.html) gives the two directed payments and the full prime-count bound. The exact rational script includes both rough layers.
+
+The [rough five-prime update](../releases/v0.10/notes.html) gives the written variation bound and the full five-prime settlement. The exact script includes all of these capacity tables.

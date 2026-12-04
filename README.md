@@ -20,6 +20,8 @@ The baseline derives bounds for the original window and square cutoff from pinne
 | :--- | :--- |
 | [Research homepage](https://substratumlabs.ai/riemann-hypothesis-mobius-window/) | An overview of the Möbius-window approach and its three research stages. |
 | [Technical report](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.html) · [PDF](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.pdf) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
+| [Settling the rough five-prime layer](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.10/notes.html) | Zero positive error on monotone moves, bounded curvature near stationary points, and the full rough five-prime estimate. |
+| [Proof constellation v0.10](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.10/) · [Versioned event record](releases/v0.10/history.jsonl) | Replay the derivative-zero estimate and the complete rough five-prime settlement. |
 | [Settling the rough four-prime layer](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.9/notes.html) | One-sided pairing, whole-partner debits, and the bound for all rough four-prime terms in the retained sector. |
 | [Proof constellation v0.9](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.9/) · [Versioned event record](releases/v0.9/history.jsonl) | Replay the directional matching and the full four-prime estimate. |
 | [Settling the rough triple layer](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.8/notes.html) | The raised spacing cutoff and the estimate for all rough three-prime terms in the retained wide-ratio sector. |

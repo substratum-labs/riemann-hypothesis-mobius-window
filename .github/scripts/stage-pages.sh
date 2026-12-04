@@ -37,3 +37,6 @@ cp releases/v0.8/index.html releases/v0.8/history.jsonl releases/v0.8/notes.html
 
 mkdir -p "$output/releases/v0.9"
 cp releases/v0.9/index.html releases/v0.9/history.jsonl releases/v0.9/notes.html "$output/releases/v0.9/"
+
+mkdir -p "$output/releases/v0.10"
+cp releases/v0.10/index.html releases/v0.10/history.jsonl releases/v0.10/notes.html "$output/releases/v0.10/"
