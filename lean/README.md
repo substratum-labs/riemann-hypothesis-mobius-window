@@ -109,3 +109,5 @@ The [second free factor update](../releases/v0.20/notes.html) gives the actual e
 The [short divisor update](../releases/v0.21/notes.html) uses an exact split in the two free factors and a higher-order grid estimate. [ExchangeFreeFactors.lean](ExchangeFreeFactors.lean) and [ShortDivisorMesh.lean](ShortDivisorMesh.lean) check the finite splits, preserved divisibility, and exponent budgets. The analytic estimates and sign families are proved in the written update.
 
 [FixedProductFibers.lean](FixedProductFibers.lean) checks the finite assignment identity, the full-group sign coefficient bound, and the cutoff budgets used in the [divisor progression update](../releases/v0.22/notes.html).
+
+[PrimeAllocation.lean](PrimeAllocation.lean) and [TwoShortProgressions.lean](TwoShortProgressions.lean) check the signs, multiplicative identities, and parameters of the [two-progression update](../releases/v0.23/notes.html).
