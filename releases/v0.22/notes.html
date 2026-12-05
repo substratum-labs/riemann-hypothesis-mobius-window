@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fixed products and short divisor progressions</title>
+<link rel="stylesheet" href="../../report/report.css"></head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.22</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#fixed">Complete fixed-product sums</a></li><li><a href="#progressions">Moving divisor cutoffs</a></li></ol></nav>
+<main>
+<h1>Fixed products and short divisor progressions</h1>
+<p>Some arithmetic signs cancel exactly within a fixed product. Other complete fixed-product sums have one sign and exceed the error budget when grouped by sign. A divisor-dependent cutoff lets the proof proceed across different integers while preserving the original window.</p>
+<h2 id="fixed">Complete fixed-product sums</h2>
+<p>When two small primes may each enter either signed factor or the free factor, eight assignments can contribute at the same weight. Four carry each sign, and they cancel exactly. The ninth would place both primes in the free factor and is outside the short remainder.</p>
+<p>For a second family, take four distinct primes at scales with exponents 0.0268, 0.0210, 0.0202 and 0.0070. Fix their product and the outer row. The largest prime must enter the first signed factor. The two middle primes must enter separate free factors. The smallest prime may enter either of the other signed factors. These are the only four nonzero assignments, and they have the same sign. The limiting kernel has both signs on fixed ratio intervals, so positive and negative families of complete groups each have magnitude at least a constant times <i>Y</i><sup>0.775</sup>/log<sup>6</sup>(2<i>Y</i>). Taking absolute values after summing fixed products still exceeds the target.</p>
+<h2 id="progressions">Moving divisor cutoffs</h2>
+<p>Expand the coprimality test into genuine divisor progressions <i>q</i> dividing the outer product <i>uv</i>, and split each progression with a smooth cutoff in <i>z</i>/<i>q</i>. The existing least-common-multiple count settles <i>q</i> above <i>Y</i><sup>0.02505</sup>. The remaining wide part of each progression has a smooth lower scale <i>qY</i><sup>0.0019</sup>. The mesh ratio in the order-20 estimate then saves <i>Y</i><sup>−0.038</sup>. The zero mode retains the original physical tails and the Gaussian Fourier estimate, now with up to six cutoff factors.</p>
+<p>The remaining signed sum has <i>z</i> = <i>qb</i> with <i>b</i> below <i>Y</i><sup>0.002075</sup>, and still uses the original physical weight and cutoff. The fixed-product obstruction concerns the earlier coprime representation. The short divisor progression is a new signed expression with a Möbius factor in <i>q</i>. The full independent estimate remains open. The Lean supplement checks the finite sign sum, the four-term lower bound and the exponent comparisons.</p>
+<p><a href="../v0.21/notes.html">Previous grid estimate</a> · <a href="../../report/technical-report.html">Technical report</a> · <a href="history.jsonl">Versioned event record</a></p>
+</main></div></body></html>
