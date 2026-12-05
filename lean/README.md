@@ -117,3 +117,5 @@ The [short divisor update](../releases/v0.21/notes.html) uses an exact split in 
 [UniformDiagonalRecovery.lean](UniformDiagonalRecovery.lean) checks arithmetic budgets for the [uniform diagonal update](../releases/v0.25/notes.html).
 
 [UnequalIndexRecovery.lean](UnequalIndexRecovery.lean) checks the arithmetic budgets for the [unequal index and overlap update](../releases/v0.26/notes.html).
+
+[CompositeOverlapRecovery.lean](CompositeOverlapRecovery.lean) checks arithmetic budgets for the [outer divisor update](../releases/v0.27/notes.html).

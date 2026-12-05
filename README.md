@@ -20,6 +20,8 @@ The baseline derives bounds for the original window and square cutoff from pinne
 | :--- | :--- |
 | [Research homepage](https://substratumlabs.ai/riemann-hypothesis-mobius-window/) | An overview of the Möbius-window approach and its three research stages. |
 | [Technical report](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.html) · [PDF](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.pdf) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
+| [Changing the outer divisor in diagonal recovery](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.27/notes.html) | A uniform original-window comparison retaining the marked prime. |
+| [Proof constellation v0.27](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.27/) · [Versioned event record](releases/v0.27/history.jsonl) | Replay the new diagonal recovery. |
 | [Unequal grid indices and squarefree companions](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.26/notes.html) | The original carry-through for unequal indices and a squarefree recovery of a selected overlap. |
 | [Proof constellation v0.26](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.26/) · [Versioned event record](releases/v0.26/history.jsonl) | Replay the new signed comparisons. |
 | [Uniform diagonal recovery](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.25/notes.html) | A uniform original-window comparison with uniquely assigned companions. |
