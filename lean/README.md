@@ -113,3 +113,5 @@ The [short divisor update](../releases/v0.21/notes.html) uses an exact split in 
 [PrimeAllocation.lean](PrimeAllocation.lean) and [TwoShortProgressions.lean](TwoShortProgressions.lean) check the signs, multiplicative identities, and parameters of the [two-progression update](../releases/v0.23/notes.html).
 
 [JointMarkedTail.lean](JointMarkedTail.lean) checks the exponent and ratio comparisons in the [joint divisor update](../releases/v0.24/notes.html).
+
+[UniformDiagonalRecovery.lean](UniformDiagonalRecovery.lean) checks arithmetic budgets for the [uniform diagonal update](../releases/v0.25/notes.html).

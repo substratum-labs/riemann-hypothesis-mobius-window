@@ -20,6 +20,8 @@ The baseline derives bounds for the original window and square cutoff from pinne
 | :--- | :--- |
 | [Research homepage](https://substratumlabs.ai/riemann-hypothesis-mobius-window/) | An overview of the Möbius-window approach and its three research stages. |
 | [Technical report](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.html) · [PDF](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.pdf) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
+| [Uniform diagonal recovery](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.25/notes.html) | A uniform original-window comparison with uniquely assigned companions. |
+| [Proof constellation v0.25](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.25/) · [Versioned event record](releases/v0.25/history.jsonl) | Replay the uniform recovery estimate. |
 | [Joint divisor tails and signed recovery](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.24/notes.html) | A joint cutoff for all divisor overlaps and a same-window cancellation of selected blocks. |
 | [Proof constellation v0.24](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.24/) · [Versioned event record](releases/v0.24/history.jsonl) | Replay the joint cutoff and local signed recovery. |
 | [Two short divisor progressions](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.23/notes.html) | The outer allocation obstruction and a second moving cutoff in the original square band. |
