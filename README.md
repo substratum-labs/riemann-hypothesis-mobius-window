@@ -20,6 +20,8 @@ The baseline derives bounds for the original window and square cutoff from pinne
 | :--- | :--- |
 | [Research homepage](https://substratumlabs.ai/riemann-hypothesis-mobius-window/) | An overview of the Möbius-window approach and its three research stages. |
 | [Technical report](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.html) · [PDF](https://substratumlabs.ai/riemann-hypothesis-mobius-window/report/technical-report.pdf) | The baseline argument, the arithmetic results it uses, and the scope of verification. |
+| [Short divisors and the signed remainder](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.21/notes.html) | A high-order grid estimate and two oversized sign families in the actual remaining sum. |
+| [Proof constellation v0.21](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.21/) · [Versioned event record](releases/v0.21/history.jsonl) | Replay the exchange of free factors, the divisor-grid estimate, and the sign obstruction. |
 | [The second free factor and its endpoints](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.20/notes.html) | An averaged cutoff expansion that pays the complete second long-free-factor block. |
 | [Proof constellation v0.20](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.20/) · [Versioned event record](releases/v0.20/history.jsonl) | Replay the complete-window estimate and the endpoint test. |
 | [Settling the long free factor](https://substratumlabs.ai/riemann-hypothesis-mobius-window/releases/v0.19/notes.html) | The exact short-factor convolution, a vanishing moment, and the genuine lattice error. |

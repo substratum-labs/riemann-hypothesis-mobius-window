@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Short divisors and the signed remainder</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.21</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#exchange">Exchange the free factors</a></li><li><a href="#mesh">Short divisor grids</a></li><li><a href="#signs">The signed remainder</a></li></ol></nav>
+<main>
+<h1>Short divisors and the signed remainder</h1>
+<p>We remove another subblock from the original smooth Möbius window at a cost of <i>o</i>(<i>Y</i><sup>3/4</sup>). In the remaining block, both positive and negative families are individually larger than the entire error budget. The independent one-sided bound remains open.</p>
+<h2 id="exchange">Exchange the free factors</h2>
+<p>Write <i>n</i> = <i>A</i>ℓ<i>t</i>, with <i>A</i> = <i>chk</i>, using the exact averaged cutoff expansion. A symmetric cutoff in log(<i>t</i>/ℓ) assigns complementary weights to the two choices of free variable. Write <i>z</i> for that variable, <i>j</i> for the other one, and <i>B</i> = <i>Aj</i>. Counting the fixed labels on dyadic slices of the actual kernel settles <i>A</i> ≤ <i>Y</i><sup>0.0249</sup>. Counting them directly settles <i>B</i> ≤ <i>Y</i><sup>0.04999</sup> in either direction. <a href="../v0.20/notes.html">Averaged cutoff expansion</a></p>
+<h2 id="mesh">Short divisor grids</h2>
+<p>Introduce a complementary pair of soft cutoffs in the free variable. On the large-variable side, a divisor <i>q</i> of the free variable divides the same original product <i>n</i>. As the row label <i>m</i> is divisible by both <i>r</i> and <i>q</i>, counting rows with the least common multiple retains the actual overlap. Divisors <i>q</i> &gt; <i>Y</i><sup>0.02505</sup> cost <i>o</i>(<i>Y</i><sup>3/4</sup>).</p>
+<p>For smaller divisors, the original integer tails are summable by the two fixed contour bounds. On each retained grid, smooth the internal cutoffs at a total cost below the target and use an order-800 Poisson comparison. The ratio of grid spacing to the scale of the lower cutoff gives <i>Y</i><sup>−0.032</sup>. At zero grid frequency, the original low-frequency filter and the Gaussian decay of the completed cutoff product give the continuous estimate. The resulting signed reduction leaves both free variables below <i>Y</i><sup>0.025335</sup>.</p>
+<h2 id="signs">The signed remainder</h2>
+<p>The limiting high-frequency kernel is nonzero, so it has a fixed ratio interval on which its sign is constant and its magnitude is bounded below. Within that interval, the two prime outer factors and the five inner labels can be chosen at compatible scales. Taking <i>c</i> prime or twice an odd prime gives opposite signs in the same original window. The other four inner labels have exponents 0.004, 0.004, 0.020 and 0.021, and <i>c</i> has exponent 0.026. These families are in the short-variable remainder and each has absolute contribution at least a constant times <i>Y</i><sup>0.775</sup>/log<sup>7</sup>(2<i>Y</i>).</p>
+<p>Thus an absolute bound on this remainder cannot reach the target. Its signed net contribution, and the shared arithmetic inputs of the existing proof route, remain open. The accompanying Lean files check finite identities and exponent comparisons. The mesh, kernel and prime-family estimates are written arguments.</p>
+<p><a href="../../report/technical-report.html">Technical report</a> · <a href="history.jsonl">Versioned event record</a></p>
+</main>
+</div>
+</body>
+</html>
