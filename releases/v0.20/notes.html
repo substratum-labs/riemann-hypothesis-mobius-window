@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The second free factor and its endpoints</title>
+<link rel="stylesheet" href="../../report/report.css">
+</head>
+<body>
+<header><a href="../../index.html">Research archive</a><div><a href="index.html">Proof constellation v0.20</a></div></header>
+<div class="layout">
+<nav aria-label="Contents"><strong>Contents</strong><ol><li><a href="#split">The second expansion</a></li><li><a href="#windows">Complete and partial windows</a></li><li><a href="#positive">A positive upper-endpoint family</a></li><li><a href="#average">Averaging the auxiliary cutoffs</a></li></ol></nav>
+<main>
+<div class="edition">Research update · December 2026</div>
+<h1>The second free factor and its endpoints</h1>
+<p>A second exact short-factor expansion settles an additional part of the original square-band sum. At genuine truncated intervals, the terms keep an explicit endpoint integral. One such family has positive size at least a constant times <var>Y</var><sup>31/40</sup>/(log <var>Y</var>)³. Averaging the auxiliary cutoffs gives a separate exact expansion in which the whole long-free-factor block can be paid.</p>
+<h2 id="split">1. The second expansion</h2>
+<p>After the first free-factor estimate, the remaining labels satisfy <var>ac</var> &gt; <var>A</var><sub>*</sub> = <var>Y</var><sup>0.04999</sup> with <var>a,c</var> ≤ <var>Z</var> = ⌈<var>Y</var><sup>0.038</sup>⌉. The strip |<var>a</var>−<var>c</var>| ≤ <var>Y</var><sup>0.0119</sup> has sufficiently few pairs for the earlier grid bound. By symmetry, take one strict orientation <var>a</var> &gt; <var>c</var> + <var>Y</var><sup>0.0119</sup>. A second truncated Möbius identity writes <var>a</var> = <var>hkt</var>, with two signed factors <var>h,k</var> ≤ ⌈√<var>Z</var>⌉ and a free factor <var>t</var>.</p>
+<p>At fixed <var>c,h,k,ℓ</var>, set <var>B</var> = <var>c</var>·<var>h</var>·<var>k</var>·<var>ℓ</var>. The actual integer in the square band is <var>n</var> = <var>Bt</var>. In addition to the previous endpoints <var>N</var><sub>−</sub>, <var>N</var><sub>+</sub>, its lower bounds are <var>c</var>(<var>c</var>+<var>Y</var><sup>0.0119</sup>)<var>ℓ</var> and <var>A</var><sub>*</sub><var>ℓ</var>, and its upper bound is <var>Zcℓ</var>. All original coprimality conditions remain.</p>
+<h2 id="windows">2. Complete and partial windows</h2>
+<p>For <var>B</var> ≤ <var>A</var><sub>*</sub>, compare the free-factor grid and its continuous integral. The total grid error over the fixed labels fits the <var>Y</var><sup>3/4</sup> budget. Write <var>X</var> = √(<var>T</var>/<var>r</var>) and <var>V</var><sub><var>Y</var></sub>(<var>z</var>) = ∫<sub>0</sub><sup><var>z</var></sup> <var>W</var><sub><var>Y</var></sub>(<var>t</var><sup>−2</sup>) d<var>t</var>, for the normalized zero-moment kernel of v0.19. If the additional bounds retain the full square window, the continuous integral is covered by the two original physical tails. Otherwise, it is exactly the difference of this primitive at the two true endpoints, times <var>X</var>/<var>B</var> and the coprime density φ(<var>uv</var>)/(<var>uv</var>).</p>
+<h2 id="positive">3. A positive upper-endpoint family</h2>
+<p>Mellin inversion of the primitive divides the kernel on Re(<var>s</var>) = 1/2 by −2<var>iω</var>. The apparent singularity at zero is removable because the kernel has the exact vanishing square moment. As <var>Y</var> grows, the Gaussian filter converges to the fixed center indicator, leaving a nonzero primitive whose Fourier support in log <var>z</var> avoids zero. Testing against translates of a nonnegative Schwartz function supported in a narrower Fourier band shows that the limit takes both signs.</p>
+<p>Choose a fixed proportional interval where the primitive is negative. In an actual positive outer rectangle take <var>u,v</var> prime and <var>r</var> = <var>h</var> = <var>k</var> = <var>ℓ</var> = 1. Choose <var>c</var> prime so that <var>Zc</var>/<var>X</var> is in that interval. The lower endpoints stay outside the original square window, and the upper endpoint <var>Zc</var> cuts it. The sign μ(<var>c</var>) = −1 then makes the truncated integral positive. The prime number theorem on these fixed proportional intervals gives the stated positive size after summing the genuine rows and the grid error.</p>
+<p>The positive family belongs to the fixed-cutoff expansion. The exact cutoff average below changes how the expanded terms are grouped.</p>
+<h2 id="average">4. Averaging the auxiliary cutoffs</h2>
+<p>Choose two independent truncated Gaussian logarithmic cutoffs for the first expansion, each supported between <var>Y</var><sup>0.038</sup> and <var>Y</var><sup>0.040</sup>. For every pair of these cutoffs, the mixed convolution identity is exact, since the product of the cutoffs covers every retained <var>n</var>. Independence gives one survival probability for each signed factor. Smooth the product split within a range already covered by the first free-factor estimate, and smooth the ordering of the signed factors with complementary symmetric probabilities. The larger-factor expansion remains exact on the resulting support.</p>
+<p>The actual free-factor weight is now a product of three monotone probabilities in log <var>n</var>, times the genuine square-band weight. The added variations are bounded, so the integer grid comparison is unchanged. In the continuous integral, replacing the truncated Gaussians by full Gaussians and completing the physical endpoints cost less than the target error. On the completed line the product of three Gaussian distribution functions has a Fourier transform bounded by a fixed multiple of <var>L</var> exp(−2·10<sup>−7</sup><var>Lω</var>²/3) at angular frequency 2<var>ω</var>, from an imaginary contour shift. Below height 900 the actual Mellin filter is already exponentially small. Above 900 the Fourier estimate pays the integral.</p>
+<p>This pays every fixed-label contribution with <var>B</var> ≤ <var>A</var><sub>*</sub> in the averaged expansion, including those whose fixed-cutoff analogues were incomplete. The original physical window and scale are preserved. The signed <var>B</var> &gt; <var>A</var><sub>*</sub> remainder and the independent 3/4 bound are still open.</p>
+<p><a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/blob/main/lean/SecondFreeEndpoints.lean">Endpoint Lean checks</a> · <a href="https://github.com/substratum-labs/riemann-hypothesis-mobius-window/blob/main/lean/AveragedFactorEndpoints.lean">Cutoff average Lean checks</a> · <a href="../v0.19/notes.html">First free-factor estimate</a> · <a href="../../report/technical-report.html">Baseline report</a></p>
+</main>
+</div>
+</body>
+</html>

@@ -30,6 +30,8 @@ The examples use Lean 4.37.0-rc1 and mathlib commit `31ce06eaadf4a200c0e1407c5f1
 | [CentralMellinBand.lean](CentralMellinBand.lean) | The compact rectangle, the Gaussian contour exponents, and the conditional Mertens exponent. |
 | [ReciprocalScaleBudget.lean](ReciprocalScaleBudget.lean) | Rational contour exponents, the square-scale interval, and the local sign cancellation. |
 | [LongFreeFactor.lean](LongFreeFactor.lean) | The finite convolution algebra and the free-factor error exponents. |
+| [SecondFreeEndpoints.lean](SecondFreeEndpoints.lean) | Endpoint equivalences, the pair strip, and rational budget and witness exponents. |
+| [AveragedFactorEndpoints.lean](AveragedFactorEndpoints.lean) | Mixed cutoff coefficients and rational Gaussian tail and support checks. |
 
 Run these commands from a directory where you can create a mathlib checkout. Replace the example path with the absolute path to this repository.
 
@@ -64,6 +66,8 @@ lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/le
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/CentralMellinBand.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/ReciprocalScaleBudget.lean
 lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/LongFreeFactor.lean
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/SecondFreeEndpoints.lean
+lake env lean -DwarningAsError=true /path/to/riemann-hypothesis-mobius-window/lean/AveragedFactorEndpoints.lean
 ```
 
 The written [research update](../releases/v0.3/notes.html) gives the analytic tail estimate, the fixed-band obstruction, and the local arithmetic argument. The independent one-sided estimate remains open.
@@ -99,3 +103,5 @@ The [central Mellin band update](../releases/v0.17/notes.html) gives the finite-
 The [reciprocal square-scale update](../releases/v0.18/notes.html) gives the simultaneous cutoffs and exact coefficient recombination.
 
 The [long free factor update](../releases/v0.19/notes.html) gives the exact moment and the grid comparison on the physical window.
+
+The [second free factor update](../releases/v0.20/notes.html) gives the actual endpoint primitive and a positive subfamily.
